@@ -17,3 +17,125 @@
     text-align: center;
     border-radius: 8px;
 }
+<style>
+		.site-header {
+			position: sticky;
+			top: 0;
+			z-index: 1000;
+			background: rgba(255, 255, 255, 0.97);
+			box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+			transition: all 0.3s ease;
+		}
+
+		.logo-text {
+			font-family: 'PT Serif', serif;
+			font-size: 24px;
+			font-weight: 700;
+			letter-spacing: 0.5px;
+			color: #222;
+			text-decoration: none;
+			display: inline-block;
+			padding: 18px 0;
+		}
+
+		.logo-text span {
+			color: #2a80b9;
+		}
+
+		.sf-menu > li > a {
+			position: relative;
+			font-family: 'Raleway', sans-serif;
+			font-weight: 600;
+			letter-spacing: 0.4px;
+			transition: color 0.25s ease;
+		}
+
+		/* Smooth underline indicator on desktop nav */
+		.sf-menu > li > a::after {
+			content: "";
+			position: absolute;
+			left: 15px;
+			right: 15px;
+			bottom: 18px;
+			height: 2px;
+			background-color: #2a80b9;
+			transform: scaleX(0);
+			transform-origin: center;
+			transition: transform 0.25s ease;
+		}
+
+		.sf-menu > li:hover > a::after,
+		.sf-menu > li.active > a::after {
+			transform: scaleX(1);
+		}
+
+		/* Smooth dropdown transition */
+		.sf-menu ul {
+			border-radius: 6px;
+			box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+			border-top: 3px solid #2a80b9;
+			overflow: hidden;
+			min-width: 240px;
+		}
+
+		.sf-menu ul li a {
+			padding: 11px 18px;
+			transition: background-color 0.2s ease, padding-left 0.2s ease;
+		}
+
+		.sf-menu ul li a:hover {
+			padding-left: 24px;
+		}
+
+		/* Clean mobile accordion menu */
+		.responsive_menu {
+			display: none;
+			background: #1f252b;
+			border-bottom: 3px solid #2a80b9;
+		}
+
+		.responsive_menu.open {
+			display: block;
+		}
+
+		.responsive_menu .main_menu {
+			list-style: none;
+			margin: 0;
+			padding: 10px 20px;
+		}
+
+		.responsive_menu .main_menu > li {
+			border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+		}
+
+		.responsive_menu .main_menu > li:last-child {
+			border-bottom: none;
+		}
+
+		.responsive_menu .main_menu a {
+			display: block;
+			padding: 12px 6px;
+			color: #f1f1f1;
+			font-family: 'Raleway', sans-serif;
+			font-weight: 600;
+			text-decoration: none;
+		}
+
+		.responsive_menu .sub_menu {
+			list-style: none;
+			padding-left: 18px;
+			padding-bottom: 8px;
+			display: none;
+		}
+
+		.responsive_menu .sub_menu.open {
+			display: block;
+		}
+
+		.responsive_menu .sub_menu a {
+			font-weight: 400;
+			font-size: 14px;
+			color: #cfd8dc;
+			padding: 8px 6px;
+		}
+	</style>
