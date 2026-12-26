@@ -1,200 +1,307 @@
+
 <!DOCTYPE html>
 <html lang="en-US">
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 	<title>Codex: Genesis Camilo</title>
-    <meta name="keywords" content="">
-	<meta name="description" content="">
-    <meta name="author" content="templatemo">
-    <!-- 
+	<meta name="keywords" content="Codex, Genesis Camilo, Book Reviews, BIS 23, Portfolio">
+	<meta name="description" content="Codex by Genesis Camilo - Book reviews and BIS 23 Client Side Programming portfolio.">
+	<meta name="author" content="Genesis Camilo">
+	<!-- 
 	Medigo Template
 	http://www.templatemo.com/preview/templatemo_460_medigo
-    -->
+	-->
 
 	<!-- Google Fonts -->
-	<link href="http://fonts.googleapis.com/css?family=PT+Serif:400,700,400italic,700itali" rel="stylesheet">
-	<link href="http://fonts.googleapis.com/css?family=Raleway:400,900,800,700,500,200,100,600" rel="stylesheet">
+	<link href="https://googleapis.com" rel="stylesheet">
+	<link href="https://googleapis.com" rel="stylesheet">
 
 	<!-- Stylesheets -->
 	<link rel="stylesheet" href="bootstrap.css">
 	<link rel="stylesheet" href="misc.css">
 	<link rel="stylesheet" href="blue-scheme.css">
-	
-	<!-- JavaScripts -->
-	
 
-	<link rel="shortcut icon" href="favicon.ico" type="x-icon" />
+	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
 
+	<!-- Enhanced Navigation Styling -->
+	<style>
+		.site-header {
+			position: sticky;
+			top: 0;
+			z-index: 1000;
+			background: rgba(255, 255, 255, 0.97);
+			box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+			transition: all 0.3s ease;
+		}
+
+		.logo-text {
+			font-family: 'PT Serif', serif;
+			font-size: 24px;
+			font-weight: 700;
+			letter-spacing: 0.5px;
+			color: #222;
+			text-decoration: none;
+			display: inline-block;
+			padding: 18px 0;
+		}
+
+		.logo-text span {
+			color: #2a80b9;
+		}
+
+		.sf-menu > li > a {
+			position: relative;
+			font-family: 'Raleway', sans-serif;
+			font-weight: 600;
+			letter-spacing: 0.4px;
+			transition: color 0.25s ease;
+		}
+
+		/* Smooth underline indicator on desktop nav */
+		.sf-menu > li > a::after {
+			content: "";
+			position: absolute;
+			left: 15px;
+			right: 15px;
+			bottom: 18px;
+			height: 2px;
+			background-color: #2a80b9;
+			transform: scaleX(0);
+			transform-origin: center;
+			transition: transform 0.25s ease;
+		}
+
+		.sf-menu > li:hover > a::after,
+		.sf-menu > li.active > a::after {
+			transform: scaleX(1);
+		}
+
+		/* Smooth dropdown transition */
+		.sf-menu ul {
+			border-radius: 6px;
+			box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+			border-top: 3px solid #2a80b9;
+			overflow: hidden;
+			min-width: 240px;
+		}
+
+		.sf-menu ul li a {
+			padding: 11px 18px;
+			transition: background-color 0.2s ease, padding-left 0.2s ease;
+		}
+
+		.sf-menu ul li a:hover {
+			padding-left: 24px;
+		}
+
+		/* Clean mobile accordion menu */
+		.responsive_menu {
+			display: none;
+			background: #1f252b;
+			border-bottom: 3px solid #2a80b9;
+		}
+
+		.responsive_menu.open {
+			display: block;
+		}
+
+		.responsive_menu .main_menu {
+			list-style: none;
+			margin: 0;
+			padding: 10px 20px;
+		}
+
+		.responsive_menu .main_menu > li {
+			border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+		}
+
+		.responsive_menu .main_menu > li:last-child {
+			border-bottom: none;
+		}
+
+		.responsive_menu .main_menu a {
+			display: block;
+			padding: 12px 6px;
+			color: #f1f1f1;
+			font-family: 'Raleway', sans-serif;
+			font-weight: 600;
+			text-decoration: none;
+		}
+
+		.responsive_menu .sub_menu {
+			list-style: none;
+			padding-left: 18px;
+			padding-bottom: 8px;
+			display: none;
+		}
+
+		.responsive_menu .sub_menu.open {
+			display: block;
+		}
+
+		.responsive_menu .sub_menu a {
+			font-weight: 400;
+			font-size: 14px;
+			color: #cfd8dc;
+			padding: 8px 6px;
+		}
+	</style>
 </head>
 <body>
 
-
-	<div class="responsive_menu">
-        <ul class="main_menu">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="#">Portfolio</a>
-            	<ul>
-            		<li><a href="portfolio.html">Portfolio</a></li>
-            		
-            		<li><a href="project-slideshow.html">BIS 23 Projects</a></li>
-            	</ul>
-            </li>
-            <li><a href="#">Blog</a>
-				<ul>
-					<li><a href="blog.html">Blog</a></li>
-					<li><a href="percyjackson.html">Percy Jackson</a></li>
+	<!-- Mobile Navigation -->
+	<div class="responsive_menu" id="mobileMenu">
+		<ul class="main_menu">
+			<li class="active"><a href="index.html">Home</a></li>
+			<li class="has-sub">
+				<a href="#" class="sub-toggle">Portfolio &#9662;</a>
+				<ul class="sub_menu">
+					<li><a href="portfolio.html">All Portfolio Work</a></li>
+					<li><a href="project-slideshow.html">BIS 23 Projects</a></li>
 				</ul>
-            </li>
-           
-            <li><a href="contact.html">Contact</a></li>
-        </ul> <!-- /.main_menu -->
-    </div> <!-- /.responsive_menu -->
+			</li>
+			<li class="has-sub">
+				<a href="#" class="sub-toggle">Book Reviews &#9662;</a>
+				<ul class="sub_menu">
+					<li><a href="blog.html">All Blog Posts</a></li>
+					<li><a href="percyjackson.html">Percy Jackson &amp; the Lightning Thief</a></li>
+					<li><a href="hunger_games.html">The Hunger Games</a></li>
+					<li><a href="evelyn_hugo.html">The Seven Husbands of Evelyn Hugo</a></li>
+					<li><a href="six_of_crows.html">Six of Crows Duology</a></li>
+				</ul>
+			</li>
+			<li><a href="contact.html">Contact</a></li>
+		</ul> <!-- /.main_menu -->
+	</div> <!-- /.responsive_menu -->
+
+	<!-- Desktop Header & Navigation -->
 	<header class="site-header clearfix">
 		<div class="container">
-
 			<div class="row">
-
 				<div class="col-md-12">
-
 					<div class="pull-left logo">
-						<a href="index.html">
-							<img src="" alt="Medigo">
+						<a href="index.html" class="logo-text">
+							Codex<span>:</span> Genesis Camilo
 						</a>
-					</div>	<!-- /.logo -->
+					</div> <!-- /.logo -->
 
 					<div class="main-navigation pull-right">
-
-						<nav class="main-nav visible-md visible-lg">
+						<nav class="main-nav visible-md visible-lg" aria-label="Main Navigation">
 							<ul class="sf-menu">
-								<li><a href="index.html">Home</a></li>
-					            <li><a href="#">Portfolio</a>
-					            	<ul>
-					            		<li><a href="portfolio.html">Portfolio</a></li>
-					            		<li><a href="project-slideshow.html">BIS 23 Projects</a></li>
-					            	</ul>
-					            </li>
-					            <li class="active"><a href="blog.html">Blog</a>
+								<li class="active"><a href="index.html">Home</a></li>
+								<li>
+									<a href="portfolio.html">Portfolio &#9662;</a>
 									<ul>
-										<li><a href="blog.html">Blog</a></li>
-										<li class="active"><a href="percyjackson.html">Percy Jackson Saga</a></li>
-                                        <li class="active"><a href="hunger_games.html">The Hunger Games Saga</a></li>
-                                        <li class="active"><a href="evelyn_hugo.html">The Seven Husbands of Evenlyn Hugo</a></li>
-                                        <li class="active"><a href="six_of_crows.html">Six of Crows Duology</a></li>
-                                    </ul>
-					            </li>
-		
-					            <li><a href="contact.html">Contact</a></li>
+										<li><a href="portfolio.html">All Portfolio Work</a></li>
+										<li><a href="project-slideshow.html">BIS 23 Projects</a></li>
+									</ul>
+								</li>
+								<li>
+									<a href="blog.html">Book Reviews &#9662;</a>
+									<ul>
+										<li><a href="blog.html">All Blog Posts</a></li>
+										<li><a href="percyjackson.html">Percy Jackson &amp; the Lightning Thief</a></li>
+										<li><a href="hunger_games.html">The Hunger Games</a></li>
+										<li><a href="evelyn_hugo.html">The Seven Husbands of Evelyn Hugo</a></li>
+										<li><a href="six_of_crows.html">Six of Crows Duology</a></li>
+									</ul>
+								</li>
+								<li><a href="contact.html">Contact</a></li>
 							</ul> <!-- /.sf-menu -->
 						</nav> <!-- /.main-nav -->
 
-						<!-- This one in here is responsive menu for tablet and mobiles -->
-					    <div class="responsive-navigation visible-sm visible-xs">
-					        <a href="#nogo" class="menu-toggle-btn">
-					            <i class="fa fa-bars"></i>
-					        </a>
-					    </div> <!-- /responsive_navigation -->
-
+						<!-- Responsive menu button for tablet and mobile -->
+						<div class="responsive-navigation visible-sm visible-xs">
+							<a href="#mobileMenu" id="menuToggle" class="menu-toggle-btn" aria-label="Toggle Navigation Menu">
+								<i class="fa fa-bars"></i>
+							</a>
+						</div> <!-- /responsive_navigation -->
 					</div> <!-- /.main-navigation -->
-
 				</div> <!-- /.col-md-12 -->
-
 			</div> <!-- /.row -->
-
 		</div> <!-- /.container -->
 	</header> <!-- /.site-header -->
 
 	<section id="homeIntro" class="parallax first-widget">
-	    <div class="parallax-overlay">
-		    <div class="container home-intro-content">
-		        <div class="row">
-		        	<div class="col-md-12">
-		        		<h2>My name is Genesis Camilo.</h2>
-		        		<p>This is my final project for BIS 23 Client Side Programming and the idea I decided to tackle was the reading Crisis that is happening in the world. feel disenfranchised from reading and sometimes they want to start but find themselves not knowing where to start.</p>
-		        		<p>This is a hybrid project where on one side this will show my conprehension of the class by showing my skills in using HTML, CSS, and Javascript correctly.</p>
-		        	</div> <!-- /.col-md-12 -->
-		        </div> <!-- /.row -->
-		    </div> <!-- /.container -->
-	    </div> <!-- /.parallax-overlay -->
+		<div class="parallax-overlay">
+			<div class="container home-intro-content">
+				<div class="row">
+					<div class="col-md-12">
+						<h2>My name is Genesis Camilo.</h2>
+						<p>This is my final project for BIS 23 Client-Side Programming, and the idea I decided to tackle is the reading crisis happening in the world. Many people feel disenfranchised from reading—and sometimes they want to begin, but find themselves not knowing where to start.</p>
+						<p>This is a hybrid project: on one side it offers beginner-friendly book reviews, and on the other it demonstrates my skills in using HTML, CSS, and JavaScript effectively.</p>
+					</div> <!-- /.col-md-12 -->
+				</div> <!-- /.row -->
+			</div> <!-- /.container -->
+		</div> <!-- /.parallax-overlay -->
 	</section> <!-- /#homeIntro -->
 
 	<section class="cta clearfix">
 		<div class="container">
 			<div class="row">
 				<div class="col-md-12">
-					<h4 class="cta-title"><strong>Want to go ahead and see my what I have learn this semester</strong> there you will see every Assignment, Project and Coursework.</h4>
-					<a href="portfolio.html" class="main-button accent-color">BIS 23 Portfolio<i class="icon-button fa fa-arrow-right"></i></a>
+					<h4 class="cta-title"><strong>Want to see what I have learned this semester?</strong> Explore every assignment, project, and piece of coursework.</h4>
+					<a href="portfolio.html" class="main-button accent-color">BIS 23 Portfolio <i class="icon-button fa fa-arrow-right"></i></a>
 				</div> <!-- /.col-md-12 -->
 			</div> <!-- /.row -->
 		</div> <!-- /.container -->
 	</section> <!-- /.cta -->
-<div id="popupOverlay" class="modal-overlay">
-<div id="popup" class="modal-box"></div>
-</div>
+
+	<div id="popupOverlay" class="modal-overlay">
+		<div id="popup" class="modal-box"></div>
+	</div>
+
 	<section class="light-content services">
 		<div class="container">
 			<div class="row">
-
-				
-
-				<div class="col-md-4 col-sm-4">
+				<div class="col-md-3 col-sm-6">
 					<div class="service-box-wrap">
 						<div class="service-icon-wrap">
 							<i class="fa fa-mobile-phone fa-2x"></i>
-						</div> <!-- /.service-icon-wrap -->
+						</div>
 						<div class="service-cnt-wrap">
-							<h3 class="service-title"></h3>
-							<p>Check <a rel="nofollow" href="portfolio.html">Here</a> to see Class Projects.</p>
-						</div> <!-- /.service-cnt-wrap -->
-					</div> <!-- /.service-box-wrap -->
-				</div> <!-- /.col-md-4 -->
+							<h3 class="service-title">Class Projects</h3>
+							<p>Check <a rel="nofollow" href="portfolio.html">here</a> to see BIS 23 class projects.</p>
+						</div>
+					</div>
+				</div> <!-- /.col-md-3 -->
 
-				<div class="col-md-4 col-sm-4">
+				<div class="col-md-3 col-sm-6">
 					<div class="service-box-wrap">
-						<h1></h1>
 						<div class="service-icon-wrap">
-							<i class="fa fa-pencil-square-o fa-2x"></i>
-						</div> <!-- /.service-icon-wrap -->
-						
+							<i class="fa fa-book fa-2x"></i>
+						</div>
 						<div class="service-cnt-wrap">
-							
-							<h3 class="service-title"></h3>
-							<p>Check <a rel="nofollow" href="blog.html">Here</a> to see Codex Reviews</p>
-						</div> <!-- /.service-cnt-wrap -->
-					</div> <!-- /.service-box-wrap -->
-				</div> <!-- /.col-md-4 -->
+							<h3 class="service-title">Codex Reviews</h3>
+							<p>Check <a rel="nofollow" href="blog.html">here</a> to browse all book reviews.</p>
+						</div>
+					</div>
+				</div> <!-- /.col-md-3 -->
 
-			</div>
-			<div class="row">
-				
-				<div class="col-md-4 col-sm-4">
+				<div class="col-md-3 col-sm-6">
 					<div class="service-box-wrap">
 						<div class="service-icon-wrap">
 							<i class="fa fa-pencil-square-o fa-2x"></i>
-						</div> <!-- /.service-icon-wrap -->
+						</div>
 						<div class="service-cnt-wrap">
-							<h3 class="service-title"></h3>
-							<p>Check <a rel="nofollow" href="percyjackson.html">Here</a> to see my first review.</p>
-						</div> <!-- /.service-cnt-wrap -->
-					</div> <!-- /.service-box-wrap -->
-				</div> <!-- /.col-md-4 -->
+							<h3 class="service-title">First Review</h3>
+							<p>Check <a rel="nofollow" href="percyjackson.html">here</a> to read my Percy Jackson review.</p>
+						</div>
+					</div>
+				</div> <!-- /.col-md-3 -->
 
-			<div class="row">
-				
-				<div class="col-md-4 col-sm-4">
+				<div class="col-md-3 col-sm-6">
 					<div class="service-box-wrap">
 						<div class="service-icon-wrap">
-							<i class="fa fa-code fa-2x"></i>
-						</div> <!-- /.service-icon-wrap -->
+							<i class="fa fa-envelope-o fa-2x"></i>
+						</div>
 						<div class="service-cnt-wrap">
-							<h3 class="service-title"></h3>
-							<p>Check <a rel="nofollow" href="contact.html">Here</a> to see Contact page</p>
-						</div> <!-- /.service-cnt-wrap -->
-					</div> <!-- /.service-box-wrap -->
-				</div> <!-- /.col-md-4 -->
-
-				
-
+							<h3 class="service-title">Get in Touch</h3>
+							<p>Check <a rel="nofollow" href="contact.html">here</a> to visit the Contact page.</p>
+						</div>
+					</div>
+				</div> <!-- /.col-md-3 -->
 			</div> <!-- /.row -->
 		</div> <!-- /.container -->
 	</section> <!-- /.services -->
@@ -205,105 +312,89 @@
 				<div class="col-md-12">
 					<div class="section-header">
 						<h2 class="section-title">Our Lovely Reviews</h2>
-						<p class="section-desc">This pop up photos if click would take you to the Book review of your selection where you can read a comprehensive review of books that I find are great gateway to start reading.</p>
+						<p class="section-desc">Click any book card below to open a comprehensive review of stories that make great gateways into reading.</p>
 					</div> <!-- /.section-header -->
 				</div> <!-- /.col-md-12 -->
 			</div> <!-- /.row -->
 		</div> <!-- /.container -->
+
 		<div id="portfolio-carousel" class="portfolio-carousel portfolio-holder">
 			<div class="item">
 				<div class="thumb-post">
 					<div class="overlay">
 						<div class="overlay-inner">
 							<div class="portfolio-infos">
-								<span class="meta-category"></span>
-								<h3 class="portfolio-title"><a href="percyjackson.html">Percy Jackson and the Lightning Thief</a></h3>
+								<span class="meta-category">Rick Riordan</span>
+								<h3 class="portfolio-title"><a href="percyjackson.html">Percy Jackson &amp; the Lightning Thief</a></h3>
 							</div>
 							<div class="portfolio-expand">
-								<a class="fancybox" href="percyjackson.html" title="Visual Admin">
+								<a class="fancybox" href="percyjackson.html" title="Percy Jackson">
 									<i class="fa fa-expand"></i>
 								</a>
 							</div>
 						</div>
 					</div>
-					<a href=""></a>
+					<img src="percy1.png" alt="Percy Jackson and the Lightning Thief">
 				</div>
 			</div> <!-- /.item -->
+
 			<div class="item">
 				<div class="thumb-post">
 					<div class="overlay">
 						<div class="overlay-inner">
 							<div class="portfolio-infos">
-								<span class="meta-category"></span>
-								<h3 class="portfolio-title"><a href="percyjackson.html"></a></h3>
-							</div>
-							<div class="portfolio-expand">
-								<a class="fancybox" href="percyjackson.html" title="Compass Template">
-									<i class="fa fa-expand"></i>
-								</a>
-							</div>
-						</div>
-					</div>
-					<img src="" alt="">
-				</div>
-			</div> <!-- /.item -->
-			<div class="item">
-				<div class="thumb-post">
-					<div class="overlay">
-						<div class="overlay-inner">
-							<div class="portfolio-infos">
-								<span class="meta-category"></span>
+								<span class="meta-category">Suzanne Collins</span>
 								<h3 class="portfolio-title"><a href="hunger_games.html">The Hunger Games</a></h3>
 							</div>
 							<div class="portfolio-expand">
-								<a class="fancybox" href="" title="Awesome Theme">
+								<a class="fancybox" href="hunger_games.html" title="The Hunger Games">
 									<i class="fa fa-expand"></i>
 								</a>
 							</div>
 						</div>
 					</div>
-					<img src="" alt="Awesome Theme">
+					<img src="img1.jpg" alt="The Hunger Games">
 				</div>
 			</div> <!-- /.item -->
+
 			<div class="item">
 				<div class="thumb-post">
 					<div class="overlay">
 						<div class="overlay-inner">
 							<div class="portfolio-infos">
-								<span class="meta-category"></span>
-								<h3 class="portfolio-title"><a href="evelyn_hugo.html"></a></h3>
+								<span class="meta-category">Taylor Jenkins Reid</span>
+								<h3 class="portfolio-title"><a href="evelyn_hugo.html">The Seven Husbands of Evelyn Hugo</a></h3>
 							</div>
 							<div class="portfolio-expand">
-								<a class="fancybox" href="" title="Volton Personal Site">
+								<a class="fancybox" href="evelyn_hugo.html" title="The Seven Husbands of Evelyn Hugo">
 									<i class="fa fa-expand"></i>
 								</a>
 							</div>
 						</div>
 					</div>
-					<img src="" alt="">
+					<img src="images/includes/blogthumb3.jpg" alt="The Seven Husbands of Evelyn Hugo">
 				</div>
 			</div> <!-- /.item -->
+
 			<div class="item">
 				<div class="thumb-post">
 					<div class="overlay">
 						<div class="overlay-inner">
 							<div class="portfolio-infos">
-								<span class="meta-category"></span>
-								<h3 class="portfolio-title"><a href="six_of_crows.html">Rectangle Design</a></h3>
+								<span class="meta-category">Leigh Bardugo</span>
+								<h3 class="portfolio-title"><a href="six_of_crows.html">Six of Crows Duology</a></h3>
 							</div>
 							<div class="portfolio-expand">
-								<a class="fancybox" href="" title="">
+								<a class="fancybox" href="six_of_crows.html" title="Six of Crows Duology">
 									<i class="fa fa-expand"></i>
 								</a>
 							</div>
 						</div>
 					</div>
-					<img src="" alt="">
+					<img src="images/includes/blogthumb2.jpg" alt="Six of Crows Duology">
 				</div>
 			</div> <!-- /.item -->
-			
-			</div> <!-- /.item -->
-		</div> <!-- /#owl-demo -->
+		</div> <!-- /#portfolio-carousel -->
 	</section> <!-- /.portfolio-holder -->
 
 	<section class="testimonials-widget">
@@ -313,20 +404,20 @@
 					<div class="bxslider">
 						<div class="testimonial">
 							<div class="testimonial-content">
-								<span class="testimonial-author">Evans Monroes-Blog Reader</span>
-								<p class="testimonial-description">Thank you for your reviews I want to come back to read but I felt nervous to buy a book without knowing what I was buying. You make me want to really buy and read the Six of Crows Duology.</p>
+								<span class="testimonial-author">Evans Monroe — Blog Reader</span>
+								<p class="testimonial-description">Thank you for your reviews! I wanted to get back into reading, but I felt nervous buying a book without knowing what to expect. You made me want to buy and read the Six of Crows Duology.</p>
 							</div>
 						</div>
 						<div class="testimonial">
 							<div class="testimonial-content">
-								<span class="testimonial-author">Tessa Young - Writer</span>
-								<p class="testimonial-description">I also have a blog where I review books and reading your insight on this book help me get a different perspective on books that I have read years ago. It make me want to go back and read ot again thinking of this nuances.</p>
+								<span class="testimonial-author">Tessa Young — Writer</span>
+								<p class="testimonial-description">I also have a blog where I review books, and reading your insights helped me see a fresh perspective on books I read years ago. It makes me want to go back and re-read them with those nuances in mind.</p>
 							</div>
 						</div>
 						<div class="testimonial">
 							<div class="testimonial-content">
-								<span class="testimonial-author">Britney Johnson-Blog Reader</span>
-								<p class="testimonial-description">I really love how everything is organized in a way that you don't have to scroll much to find what you looking.</p>
+								<span class="testimonial-author">Britney Johnson — Blog Reader</span>
+								<p class="testimonial-description">I really love how everything is organized in a way where you don't have to scroll much to find what you're looking for.</p>
 							</div>
 						</div>
 					</div> <!-- /.bxslider -->
@@ -341,7 +432,7 @@
 				<div class="col-md-12">
 					<div class="section-header">
 						<h2 class="section-title">Meet Me</h2>
-						<p class="section-desc">My name is Genesis Camilo and I am a student at CUNY Bronx Community College in the Bronx. I really love reading and learning things that I have no knowledge of. Beign a college student have help me perseve and continue no matter how tire or how little motivation there is.</p>
+						<p class="section-desc">My name is Genesis Camilo, and I am a student at CUNY Bronx Community College in the Bronx. I really love reading and learning things outside my comfort zone. Being a college student has helped me persevere and keep going no matter how tired I am or how little motivation there is.</p>
 					</div> <!-- /.section-header -->
 				</div> <!-- /.col-md-12 -->
 			</div> <!-- /.row -->
@@ -349,84 +440,82 @@
 		<div class="team-members">
 			<div class="container">
 				<div class="row">
-
 					<div class="col-md-4 col-sm-4">
 						<div class="team-member">
 							<div class="thumb-post">
-								<img src="images/includes/member1.jpg" alt="">
-								<span class="member-role">Computer Information System Student</span>
+								<img src="images/includes/member1.jpg" alt="Genesis Camilo">
+								<span class="member-role">Computer Information Systems Student</span>
 							</div>
 							<div class="member-content">
 								<h4 class="member-name">Genesis Camilo</h4>
-								<p> </p>
+								<p></p>
 							</div>
 						</div> <!-- /.team-member -->
 					</div> <!-- /.col-md-4 -->
-
 				</div> <!-- /.row -->
 			</div> <!-- /.container -->
 		</div> <!-- /.team-members -->
 	</section> <!-- /.our-team -->
 	
 	<section id="blogPosts" class="parallax">
-	    <div class="parallax-overlay">
-		    <div class="container">
-		        <div class="row">
-		        	<div class="col-md-12">
-		        		<div class="section-header">
-							<h2 class="section-title">Recent from our blog</h2>
-							<p class="section-desc">The Hunger Games Series By Suzanne Collins </p>
+		<div class="parallax-overlay">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-12">
+						<div class="section-header">
+							<h2 class="section-title">Recent from Our Blog</h2>
+							<p class="section-desc">Explore the latest book reviews on Codex</p>
 						</div> <!-- /.section-header -->
-		        	</div> <!-- /.col-md-12 -->
-		        </div> <!-- /.row -->
-		        <div class="row latest-posts">
-		        	<div class="col-md-4 col-sm-6">
-		        		<div class="blog-post clearfix">
-		        			<div class="thumb-post">
-		        				<a href="hunger_games.html"><img src="" alt="" class="img-circle"></a>
-		        			</div>
-		        			<div class="blog-post-content">
-		        				<h4 class="post-title"><a href="hunger_games.html">Comprehensive Review of Suzanne Collins Books and the lessons that we should learn from.</a></h4>
-		        				<span class="meta-post-date">20 Sep 2026</span>
-		        			</div>
-		        		</div> <!-- /.blog-post -->
-		        	</div> <!-- /.col-md-4 -->
-		        	<div class="col-md-4 col-sm-6">
-		        		<div class="blog-post clearfix">
-		        			<div class="thumb-post">
-		        				<a href="percyjackson.html"><img src="" alt="" class="img-circle"></a>
-		        			</div>
-		        			<div class="blog-post-content">
-		        				<h4 class="post-title"><a href="percyjackson.html">Comprehensive Review of Rick Riordan Percy Jackson Books and also a sprikle of my opinion. </a></h4>
-		        				<span class="meta-post-date">10 Sep 2026</span>
-		        			</div>
-		        		</div> <!-- /.blog-post -->
-		        	</div> <!-- /.col-md-4 -->
-		        	<div class="col-md-4 col-sm-6">
-		        		<div class="blog-post clearfix">
-		        			<div class="thumb-post">
-		        				<a href="six_of_crows.html"><img src="" alt="" class="img-circle"></a>
-		        			</div>
-		        			<div class="blog-post-content">
-		        				<h4 class="post-title"><a href="six_of_crows.html">Comprehensive Review of Leigh Bardugo' Six Of Crows Duology and the theme that this book show page by page. </a></h4>
-		        				<span class="meta-post-date">20 Oct 2026</span>
-		        			</div>
-		        		</div> <!-- /.blog-post -->
-		        	</div> <!-- /.col-md-4 -->
-					<div class="col-md-4 col-sm-6">
-		        		<div class="blog-post clearfix">
-		        			<div class="thumb-post">
-		        				<a href="evelyn_hugo.html"><img src="" alt="" class="img-circle"></a>
-		        			</div>
-		        			<div class="blog-post-content">
-		        				<h4 class="post-title"><a href="evelyn_hugo.html">Comprehensive Codex Review of Taylor Jenkins Reed.</a></h4>
-		        				<span class="meta-post-date">28 Oct 2026</span>
-		        			</div>
-		        		</div> <!-- /.blog-post -->
-		        	</div> <!-- /.col-md-4 -->
-		        </div> <!-- /.row -->
-		    </div> <!-- /.container -->
-	    </div> <!-- /.parallax-overlay -->
+					</div> <!-- /.col-md-12 -->
+				</div> <!-- /.row -->
+				<div class="row latest-posts">
+					<div class="col-md-6 col-sm-6">
+						<div class="blog-post clearfix">
+							<div class="thumb-post">
+								<a href="hunger_games.html"><img src="images/includes/blogthumb1.jpg" alt="The Hunger Games" class="img-circle"></a>
+							</div>
+							<div class="blog-post-content">
+								<h4 class="post-title"><a href="hunger_games.html">Comprehensive Review of Suzanne Collins's The Hunger Games and the lessons we can learn from it.</a></h4>
+								<span class="meta-post-date">20 Sep 2026</span>
+							</div>
+						</div> <!-- /.blog-post -->
+					</div> <!-- /.col-md-6 -->
+					<div class="col-md-6 col-sm-6">
+						<div class="blog-post clearfix">
+							<div class="thumb-post">
+								<a href="percyjackson.html"><img src="images/includes/blogthumb2.jpg" alt="Percy Jackson" class="img-circle"></a>
+							</div>
+							<div class="blog-post-content">
+								<h4 class="post-title"><a href="percyjackson.html">Comprehensive Review of Rick Riordan's Percy Jackson &amp; the Lightning Thief, plus a sprinkle of my opinion.</a></h4>
+								<span class="meta-post-date">10 Sep 2026</span>
+							</div>
+						</div> <!-- /.blog-post -->
+					</div> <!-- /.col-md-6 -->
+					<div class="col-md-6 col-sm-6">
+						<div class="blog-post clearfix">
+							<div class="thumb-post">
+								<a href="six_of_crows.html"><img src="images/includes/blogthumb2.jpg" alt="Six of Crows" class="img-circle"></a>
+							</div>
+							<div class="blog-post-content">
+								<h4 class="post-title"><a href="six_of_crows.html">Comprehensive Review of Leigh Bardugo's Six of Crows Duology and the themes woven page by page.</a></h4>
+								<span class="meta-post-date">20 Oct 2026</span>
+							</div>
+						</div> <!-- /.blog-post -->
+					</div> <!-- /.col-md-6 -->
+					<div class="col-md-6 col-sm-6">
+						<div class="blog-post clearfix">
+							<div class="thumb-post">
+								<a href="evelyn_hugo.html"><img src="images/includes/blogthumb3.jpg" alt="The Seven Husbands of Evelyn Hugo" class="img-circle"></a>
+							</div>
+							<div class="blog-post-content">
+								<h4 class="post-title"><a href="evelyn_hugo.html">Comprehensive Codex Review of Taylor Jenkins Reid's The Seven Husbands of Evelyn Hugo.</a></h4>
+								<span class="meta-post-date">28 Oct 2026</span>
+							</div>
+						</div> <!-- /.blog-post -->
+					</div> <!-- /.col-md-6 -->
+				</div> <!-- /.row -->
+			</div> <!-- /.container -->
+		</div> <!-- /.parallax-overlay -->
 	</section> <!-- /#blogPosts -->
 
 	<footer class="site-footer">
@@ -449,20 +538,44 @@
 			</div> <!-- /.row -->
 			<div class="row">
 				<div class="col-md-12">
-					<p class="copyright-text">Copyright &copy; 2026 Codex:Genesis Camilo</p>
+					<p class="copyright-text">Copyright &copy; 2026 Codex: Genesis Camilo</p>
 				</div> <!-- /.col-md-12 -->
 			</div> <!-- /.row -->
 		</div> <!-- /.container -->
 	</footer> <!-- /.site-footer -->
 
-	<!-- Scripts -->
-	<script src="plugins.min.js"></script>
-	<script src="medigo-custom.min.js"></script>
+	<!-- Scripts (jQuery must load BEFORE plugins and theme scripts) -->
 	<script src="jquery-1.10.2.min.js"></script>
 	<script src="jquery-migrate-1.2.1.min.js"></script>
+	<script src="plugins.min.js"></script>
+	<script src="medigo-custom.min.js"></script>
 	<script src="theme.js"></script>
-	
 
-	
+	<!-- Responsive Navigation Toggle Script -->
+	<script>
+		document.addEventListener('DOMContentLoaded', function () {
+			const menuToggle = document.getElementById('menuToggle');
+			const mobileMenu = document.getElementById('mobileMenu');
+
+			if (menuToggle && mobileMenu) {
+				menuToggle.addEventListener('click', function (e) {
+					e.preventDefault();
+					mobileMenu.classList.toggle('open');
+				});
+			}
+
+			const subToggles = document.querySelectorAll('.sub-toggle');
+			subToggles.forEach(function (toggle) {
+				toggle.addEventListener('click', function (e) {
+					e.preventDefault();
+					const subMenu = this.nextElementSibling;
+					if (subMenu) {
+						subMenu.classList.toggle('open');
+					}
+				});
+			});
+		});
+	</script>
+
 </body>
 </html>
