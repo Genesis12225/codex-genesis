@@ -22,5 +22,6 @@ document.querySelectorAll("input").forEach(input => {
     input.addEventListener("input", calculateTotals);
 });
 
+calculateTotals();
 
 calculateTotals();
