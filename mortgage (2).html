@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mortgage Calculator</title>
+    <link rel="stylesheet" href="styles copy.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="modernizr.custom.05819.js"></script>
+    <script src="modernizr.js"></script>
+    <script defer src="all.min.js"></script>
+</head>
+<style>
+
+body{
+    background-color: #fff;
+}
+main{
+    background-color: #fff;
+}
+h1{
+    background-color: aliceblue;
+    color:black;
+    font-size: 100%;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+input{
+    background-color: aliceblue;
+    width: 80px;
+    text-align: end;
+}
+    #mortgageForm {
+  width: 400px;
+  height: 100px;
+  padding: 30px;
+  border:  solid white;
+  box-sizing: border-box; 
+}
+#calculateBtn{
+    background-color: aliceblue;
+}
+button{
+    background-color: black;
+    
+}
+</style>
+<body>
+    <header>
+        <h1>Mortgage Calculator</h1>
+
+    </header>
+    <div>
+<main style="text-align: center;">
+    <form id="mortgageForm" style="text-align: center;">
+        <label for="loanAmount">Loan Amount($):</label>
+        <input id="loanAmount" required>
+
+        <label for="interestRate">Anual Interest Rate(%):</label> 
+        <input id="interestRate" required>
+
+        <label for="loanTerm">Loan Term(Years):<br></label> 
+        <input id="loanTerm" required>
+    <br><button id="calculateBtn">Calculate Mortgage</button>
+        <div id="result"></div>
+        <button><a href="class_projects.html">Go Back to Projects</a></button>
+        </form>
+    
+        <!--Script-->
+        <script>
+    document.getElementById("calculateBtn").addEventListener("click", function(event) {
+    event.preventDefault(); 
+
+    const loanAmount = parseFloat(document.getElementById("loanAmount").value);
+    const interestRate = parseFloat(document.getElementById("interestRate").value);
+    const loanTerm = parseFloat(document.getElementById("loanTerm").value);
+    const resultBox = document.getElementById("result");
+
+    if (isNaN(loanAmount) || loanAmount <= 0) {
+        resultBox.textContent = "Please enter a valid Loan Amount.";
+        resultBox.className = "error";
+        return;
+    }
+
+    if (isNaN(interestRate) || interestRate <= 0) {
+        resultBox.textContent = "Please enter a valid Interest Rate.";
+        resultBox.className = "error";
+        return;
+    }
+
+    if (isNaN(loanTerm) || loanTerm <= 0) {
+        resultBox.textContent = "Please enter a valid Loan Term.";
+        resultBox.className = "error";
+        return;
+    }
+
+    const monthlyRate = interestRate / 100 / 12;
+    const numberOfPayments = loanTerm * 12;
+
+    const mortgage =
+        loanAmount *
+        (monthlyRate * Math.pow(1 + monthlyRate, numberOfPayments)) /
+        (Math.pow(1 + monthlyRate, numberOfPayments) - 1);
+
+    resultBox.textContent = "The Monthly Payment You Have to Paid is: $" + mortgage.toFixed(2);
+    resultBox.className = "success";
+});
+
+</script> 
+</main>
+ </div> 
+</body> 
+</html>
