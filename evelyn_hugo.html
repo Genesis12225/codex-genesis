@@ -3,106 +3,99 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-	<title>Codex: Genesis Camilo</title>
-    <meta name="keywords" content="">
+	<title>Codex: Genesis Camilo-The Seven Husband of Evelyn Hugo</title>
+	<meta name="keywords" content="">
 	<meta name="description" content="">
-    <meta name="author" content="templatemo">
-    <!-- 
+	<meta name="author" content="Genesis Camilo">
+	<!-- 
 	Medigo Template
 	http://www.templatemo.com/preview/templatemo_460_medigo
-    -->
+	-->
 
 	<!-- Google Fonts -->
-	<link href="http://fonts.googleapis.com/css?family=PT+Serif:400,700,400italic,700itali" rel="stylesheet">
-	<link href="http://fonts.googleapis.com/css?family=Raleway:400,900,800,700,500,200,100,600" rel="stylesheet">
+	<link href="https://googleapis.com" rel="stylesheet">
+	<link href="https://googleapis.com" rel="stylesheet">
 
 	<!-- Stylesheets -->
 	<link rel="stylesheet" href="bootstrap.css">
 	<link rel="stylesheet" href="misc.css">
 	<link rel="stylesheet" href="blue-scheme.css">
+
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+
 	
-	<!-- JavaScripts -->
-	<script src="jquery-1.10.2.min.js"></script>
-	<script src="jquery-migrate-1.2.1.min.js"></script>
 
-	<link rel="shortcut icon" href="favicon.ico" type="x-icon" />
-
-</head>
-<body>
-
-
-	<div class="responsive_menu">
-        <ul class="main_menu">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="#">Portfolio</a>
-            	<ul>
-            		<li><a href="portfolio.html">Portfolio</a></li>
-            		
-            		<li><a href="project-slideshow.html">BIS 23 Projects</a></li>
-            	</ul>
-            </li>
-            <li><a href="#">Blog</a>
-				<ul>
-					<li><a href="blog.html">Blog</a></li>
-					<li><a href="percyjackson.html">Percy Jackson</a></li>
+	<!-- Mobile Navigation -->
+	<div class="responsive_menu" id="mobileMenu">
+		<ul class="main_menu">
+			<li class="active"><a href="index.html">Home</a></li>
+			<li class="has-sub">
+				<a href="#" class="sub-toggle">Portfolio &#9662;</a>
+				<ul class="sub_menu">
+					<li><a href="projects.html">Projects</a></li>
+					
 				</ul>
-            </li>
-           
-            <li><a href="contact.html">Contact</a></li>
-        </ul> <!-- /.main_menu -->
-    </div> <!-- /.responsive_menu -->
+			</li>
+			<li class="has-sub">
+				<a href="#" class="sub-toggle">Book Reviews &#9662;</a>
+				<ul class="sub_menu">
+					<li><a href="blog.html">All Blog Posts</a></li>
+					<li><a href="percyjackson.html">Percy Jackson &amp; the Lightning Thief</a></li>
+					<li><a href="hunger_games.html">The Hunger Games</a></li>
+					<li><a href="evelyn_hugo.html">The Seven Husbands of Evelyn Hugo</a></li>
+					<li><a href="six_of_crows.html">Six of Crows</a></li>
+				</ul>
+			</li>
+			
+		</ul> <!-- /.main_menu -->
+	</div> <!-- /.responsive_menu -->
 
+	<!-- Desktop Header & Navigation -->
 	<header class="site-header clearfix">
 		<div class="container">
-
 			<div class="row">
-
 				<div class="col-md-12">
-
 					<div class="pull-left logo">
-						<a href="index.html">
-							<img src="" alt="Medigo">
+						<a href="index.html" class="logo-text">
+							Codex<span>:</span> Genesis Camilo
 						</a>
-					</div>	<!-- /.logo -->
+					</div> <!-- /.logo -->
 
 					<div class="main-navigation pull-right">
-
-						<nav class="main-nav visible-md visible-lg">
+						<nav class="main-nav visible-md visible-lg" aria-label="Main Navigation">
 							<ul class="sf-menu">
-								<li><a href="index.html">Home</a></li>
-					            <li><a href="#">Portfolio</a>
-					            	<ul>
-					            		<li><a href="portfolio.html">Portfolio</a></li>
-					            		<li><a href="project-slideshow.html">BIS 23 Projects</a></li>
-					            	</ul>
-					            </li>
-					            <li class="active"><a href="blog.html">Blog</a>
+								<li class="active"><a href="index.html">Home</a></li>
+								<li>
+									<a href="portfolio.html">Portfolio &#9662;</a>
 									<ul>
-										<li><a href="blog.html">Blog</a></li>
-										<li class="active"><a href="percyjackson.html">Percy Jackson Saga</a></li>
-                                        <li class="active"><a href="hunger_games.html">The Hunger Games Saga</a></li>
-                                        <li class="active"><a href="evelyn_hugo.html">The Seven Husbands of Evenlyn Hugo</a></li>
-                                        <li class="active"><a href="six_of_crows.html">Six of Crows Duology</a></li>
-                                    </ul>
-					            </li>
-		
-					            <li><a href="contact.html">Contact</a></li>
+										<li><a href="projects.html">Projects</a></li>
+										<li><a href="applications.html">BIS 23 Projects</a></li>
+									</ul>
+								</li>
+								<li>
+									<a href="blog.html">Book Reviews &#9662;</a>
+									<ul>
+										<li><a href="blog.html">All Blog Posts</a></li>
+										<li><a href="percyjackson.html">Percy Jackson &amp; the Lightning Thief</a></li>
+										<li><a href="hunger_games.html">The Hunger Games</a></li>
+										<li><a href="evelyn_hugo.html">The Seven Husbands of Evelyn Hugo</a></li>
+										<li><a href="six_of_crows.html">Six of Crows</a></li>
+									</ul>
+								</li>
 							</ul> <!-- /.sf-menu -->
 						</nav> <!-- /.main-nav -->
 
-						<!-- This one in here is responsive menu for tablet and mobiles -->
-					    <div class="responsive-navigation visible-sm visible-xs">
-					        <a href="#nogo" class="menu-toggle-btn">
-					            <i class="fa fa-bars"></i>
-					        </a>
-					    </div> <!-- /responsive_navigation -->
-
+						<!-- Responsive menu button for tablet and mobile -->
+						<div class="responsive-navigation visible-sm visible-xs">
+							<a href="#mobileMenu" id="menuToggle" class="menu-toggle-btn" aria-label="Toggle Navigation Menu">
+								<i class="fa fa-bars"></i>
+							</a>
+						</div> <!-- /responsive_navigation -->
 					</div> <!-- /.main-navigation -->
-
 				</div> <!-- /.col-md-12 -->
-
 			</div> <!-- /.row -->
-
 		</div> <!-- /.container -->
 	</header> <!-- /.site-header -->
 
@@ -112,230 +105,197 @@
 				<div class="row">
 					<div class="col-md-6 col-sm-6">
 						<h2 class="page-title">The Seven Husbands of Evelyn Hugo</h2>
-						<h3>Written By: Taylor Jekins Reed/h3>
+						<h3>Written By: Taylor Jenkins Reid</h3>
 					</div> <!-- /.col-md-6 -->
 					<div class="col-md-6 col-sm-6 text-right">
-						<span class="page-location">Blog / The Seven Hubands of Evelyn Hugo</span>
+						<span class="page-location">Blog / The Seven Husbands of Evelyn Hugo</span>
 					</div> <!-- /.col-md-6 -->
 				</div> <!-- /.row -->
 			</div> <!-- /.container -->
 		</div> <!-- /.parallax-overlay -->
 	</div> <!-- /.pageTitle -->
 
-
 	<div class="container">	
 		<div class="row">
-
 			<div class="col-md-8 blog-posts">
 				<div class="row">
 					<div class="col-md-12">
 						<div class="post-blog">
-						
-		<button id="playBtn">Click to watch Brief Video</button>		
-             <iframe
-            id="ytplayer"
-           width="560"
-          height="315"
-          src="https://www.youtube.com/embed/3cFY_anZTnk?si=EgU6Mvl71VfwVlap" 
-         frameborder="0"
-         allow="autoplay; encrypted-media"
-        allowfullscreen></iframe>
-		
-                     
+							<button id="playBtn">Click to watch Brief Video</button>		
+							<iframe
+								id="ytplayer"
+								width="560"
+								height="315"
+								src="https://www.youtube.com/embed/t0ldj4EyYhQ?si=uyi_kr73HuWdUgsF" 
+								frameborder="0"
+								allow="autoplay; encrypted-media"
+								allowfullscreen>
+							</iframe>
+
 							<div class="blog-content">
 								<span class="meta-date"><a href="#"></a></span>
 								<span class="meta-comments"><a href="#blog-comments"></a></span>
 								<span class="meta-author"><a href="#blog-author"></a></span>
+
 								<h3>Summary of the Book:</h3>
-								<p></p>
-								<p> The Seven Husbands of Evelyn Hugo is a book that is famous in the young generation because it works like a biography inside a fictional book where the protagonist is a old Hollywood super star that has to do things that are not let said morally correct but having in mind the time period from the 60's it makes sense that she have take those decisions. </p>
-								<p>In the book she married seven husbands and at the end her happiest moments was with someone she has to keep secret.</p>
+								<p>The Seven Husbands of Evelyn Hugo is a book that has become hugely popular with younger readers because it reads like a biography inside a fictional story. The protagonist is an Old Hollywood superstar who has to make choices that aren't always morally right—yet keeping the 1960s time period in mind, you understand why she felt forced to make those decisions.</p>
+								<p>Over the course of the book she marries seven husbands, and in the end her happiest moments were spent with someone she had to keep a secret.</p>
+
 								<h3>Analysis:</h3>
-									<p>In the book, you could see how much every decision she took was to become more successful. None of her husbands she love but at the same time she has to do it because it was a different time periods. The book make a great job to show how much her decisions results on a miserable future. It shows how much in the past the LGBTQ community has to suffer to comfort to society.</p>
+								<p>In the book, you can see how every decision she made was driven by her ambition to become more successful. She didn't love most of her husbands, yet she felt she had to marry them because of the era she lived in. The book does a great job showing how those choices led to a lonely future, highlighting how much the LGBTQ community had to suffer in the past just to conform to society.</p>
 
 								<h3>Character Analysis:</h3>
+								<p>Evelyn Hugo is the protagonist, and the story is framed as an interview between an aging Old Hollywood icon and a young magazine reporter. Even near the end, Evelyn is still keeping secrets—and in a major plot twist, she and the reporter writing her biography share a hidden past. She is a deeply complex character, and you can feel the heavy toll her decisions have taken on her.</p>
 
-								<p>Evelyn Hugo is the protagonist but the book is written like an interview between a reporter and a famous old Hollywood starlet. Even at the end Evelyn was still keeping secrets and in a plot twist her and the reporter writing the book have a past. The protagonist is very complex but you could see how much her decisions have taken a toll on her. </p>
-								<h3>The primary audience:</h3>
-									<p>The primary audience of this book is anyone that like "happy" but bittersweet ending were the protagonist still alive but sometimes being alive is worse than being dead.  If you the readers are looking for a protagonist that is ambicious but have her sweet moments The Seven HUsbands of Evelyn Hugo is perfect.</h3>
-								
-										<!-- Slideshow container -->
-<div class="slideshow-container">
+								<h3>The Primary Audience:</h3>
+								<p>The primary audience for this book is anyone who appreciates a bittersweet ending—where the protagonist survives, yet realizes that survival comes with real emotional cost. If you are looking for an ambitious, flawed protagonist who still has tender, heartfelt moments, <em>The Seven Husbands of Evelyn Hugo</em> is a great pick.</p>
 
-	<!-- Full-width images with number and caption text -->
-	<div class="mySlides fade">
-	  <div class="numbertext">1 / 3</div>
-	  <img src="img1.jpg" style="width:100%">
-	  <div class="text">Caption Text</div>
-	</div>
-  
-	<div class="mySlides fade">
-	  <div class="numbertext">2 / 3</div>
-	  <img src="img2.jpg" style="width:100%">
-	  <div class="text">Caption Two</div>
-	</div>
-  
-	<div class="mySlides fade">
-	  <div class="numbertext">3 / 3</div>
-	  <img src="" style="width:100%">
-	  <div class="text">Caption Three</div>
-	</div>
-  
-	
-	<a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-	<a class="next" onclick="plusSlides(1)">&#10095;</a>
-  </div>
-  <br>
-  
-  
-  <div style="text-align:center">
-	<span class="dot" onclick="currentSlide(1)"></span>
-	<span class="dot" onclick="currentSlide(2)"></span>
-	<span class="dot" onclick="currentSlide(3)"></span>
-  </div>
+								<!-- Slideshow container -->
+								<div class="slideshow-container">
+									<h3>The Seven Husbands of Evelyn Hugo in Photos</h3>
+									<div class="mySlides">
+										<div class="numbertext">1 / 3</div>
+										<img src="img1.jpg" alt="Evelyn Hugo Photo 1" style="width:100%">
+										<div class="text">Caption Text</div>
+									</div>
+								  
+									<div class="mySlides">
+										<div class="numbertext">2 / 3</div>
+										<img src="img2.jpg" alt="Evelyn Hugo Photo 2" style="width:100%">
+										<div class="text">Caption Two</div>
+									</div>
+								  
+									<div class="mySlides">
+										<div class="numbertext">3 / 3</div>
+										<img src="img3.jpg" alt="Evelyn Hugo Photo 3" style="width:100%">
+										<div class="text">Caption Three</div>
+									</div>
+
+									<a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+									<a class="next" onclick="plusSlides(1)">&#10095;</a>
+								</div>
+								<br>
+
 								<h3>Themes</h3>
 								<table>
 									<tr>
-									  <th>Old Hollywood</th>
-									  <th>The book is great at representing the live of what a old Hollywood starlet would be like.</th>
-									  <th class="review">4/5 The book did a great job because they have being situations where things like this have happend.</th>
+										<th>Old Hollywood</th>
+										<td class="theme">The book captures the glamour and hidden pressures of what life as a classic Hollywood starlet was really like.</td>
+										<td class="review">4/5 — The book feels very authentic to real behind-the-scenes stories from that era.</td>
 									</tr>
 									<tr>
-									  <th>Friendship</th>
-									  <td class="theme">Friendship is a very important topic and how much are you willing to suffer for your friends.</td>
-									  <td>3/5 I think because of circumstances the author did a good job at showing how desperation could make you do harsh thing against the people you said are your friends.</td>
+										<th>Friendship</th>
+										<td class="theme">Loyalty, sacrifice, and how much a person is willing to endure for the people they care about.</td>
+										<td class="review">3/5 — The author does a strong job showing how desperation can strain even the closest friendships.</td>
 									</tr>
 									<tr>
-									  <th>Sexual Identity</th>
-									  <td class="theme">The main character has to be in the closet because of fear of losing her career, having to marry men that she did not love but having to lie and said that the love of her life is just someone she knew in passing.</td>
-										<td>4/5 This theme is one if not the most important in the study because of the time period everything was worse than it should have being.</td>
+										<th>Sexual Identity</th>
+										<td class="theme">Evelyn stays closeted out of fear of losing her career, marrying men she doesn't love while hiding the true love of her life.</td>
+										<td class="review">4/5 — One of the most powerful themes in the novel, made even heavier by the prejudices of the era.</td>
 									</tr>
-								  </table>
-								
+								</table>
 
-								<h3>Memorable Quote:</h3>
-
+								<h3>Memorable Quotes:</h3>
 								<blockquote>
 									“People think that intimacy is about sex. But intimacy is about truth. When you realize you can tell someone your truth… when you can show yourself to them… and their response is ‘you’re safe with me’—that’s intimacy.”
 								</blockquote>
-								<p>Taylor Jenkins Reed<cite>in The Seven Husbands of Evelyn by Evelyn.</cite></p>
+								<p>Taylor Jenkins Reid <cite>in The Seven Husbands of Evelyn Hugo (said by Evelyn Hugo)</cite></p>
+
 								<blockquote>
 									“Never let anyone make you feel ordinary.”
 								</blockquote>
-								<p>Taylor Jenkins Reed<cite>in The Seven Husbands of Evelyn by Evelyn.</cite></p>
-								<h3></h3>
-								<p></p>
-								<h3>Opinions: </h3>
-								<p>This book is very enjoyable it takes to a wild ride on the life of a woman that has to fight for everything she has since she was very young. The protagonist is a great example of how the time period could really change someone decison making skill. This book would be great if you are looking for a book about love, deception but devotion until the last moments.</p>
+								<p>Taylor Jenkins Reid <cite>in The Seven Husbands of Evelyn Hugo (said by Evelyn Hugo)</cite></p>
+
+								<h3>Opinions:</h3>
+								<p>This book is captivating—it takes you on a wild ride through the life of a woman who had to fight for everything she earned from a very young age. Evelyn is a compelling example of how the pressures of a time period can shape someone's choices. I recommend it if you enjoy stories about ambition, love, deception, and lifelong devotion.</p>
 
 								<div class="tag-items">
-                                    <span class="small-text">Tags:</span>
-                                    <a href="#" rel="tag">Tags</a>
-                                    <a href="#" rel="tag">Past</a>
-                                    <a href="#" rel="tag">Tradegy</a>
+									<span class="small-text">Tags:</span>
+									<a href="#" rel="tag">Old Hollywood</a>
+									<a href="#" rel="tag">Historical Fiction</a>
+									<a href="#" rel="tag">Tragedy</a>
 									<a href="#" rel="tag">Romance</a>
-									<a href="#" rel="tag">Divorce</a>
-                                </div>
+									<a href="#" rel="tag">LGBTQ+</a>
+								</div>
 							</div> <!-- /.blog-content -->
 						</div> <!-- /.post-blog -->
 					</div> <!-- /.col-md-12 -->
 				</div> <!-- /.row -->
+
 				<div class="row">
 					<div class="col-md-12">
 						<div id="blog-author" class="clearfix">
-                            <a href="#" class="blog-author-img pull-left">
-                                <img src="images/includes/author.png" alt="">
-                            </a>
-                            <div class="blog-author-info">
-                                <h4 class="author-name"><a href="#"></a></h4>
-                                <p></p>
-                            </div>
-                        </div>
+							<a href="#" class="blog-author-img pull-left">
+								<img src="author.png" alt="Genesis Camilo">
+							</a>
+							<div class="blog-author-info">
+								<h4 class="author-name"><a href="#">Genesis Camilo</a></h4>
+								<p></p>
+							</div>
+						</div>
 					</div> <!-- /.col-md-12 -->
 				</div> <!-- /.row -->
+
 				<div class="row">
 					<div class="col-md-12">
-                        <div id="blog-comments" class="blog-post-comments">
-                            <h3>3 Comments</h3>
-                            <div class="blog-comments-content">
-                                <div class="media">
-                                    <div class="pull-left">
-                                        <img class="media-object" src="images/includes/comment1.jpg" alt="">
-                                    </div>
-                                    <div class="media-body">
-                                        <div class="media-heading">
-                                        	<h4>Linda Wilson</h4> 
-                                        	<a href="#"><span>4 weeks ago</span><span>Reply</span></a>
-                                        </div>
-                                        <p> <span class="label label-primary">New</span></p>
-                                        <div class="media">
-                                            <div class="pull-left">
-                                                <img class="media-object" src="images/includes/comment2.jpg" alt="">
-                                            </div>
-                                            <div class="media-body">
-                                                <div class="media-heading">
-		                                        	<h4></h4> 
-		                                        	<a href="#"><span>5 weeks ago</span><span>Reply</span></a>
-		                                        </div>
-                                                <p> </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="media">
-                                    <div class="pull-left">
-                                        <img class="media-object" src="images/includes/comment3.jpg" alt="">
-                                    </div>
-                                    <div class="media-body">
-                                        <div class="media-heading">
-                                        	<h4></h4> 
-                                        	<a href="#"><span></span><span></span></a>
-                                        </div>
-                                        <p>.</p>
-                                    </div>
-                                </div>
-                            </div> <!-- /.blog-comments-content -->
-                        </div> <!-- /.blog-post-comments -->
-                    </div> <!-- /.col-md-12 -->
+						<div id="blog-comments" class="blog-post-comments">
+							<h3>Comments</h3>
+							<div class="blog-comments-content">
+								<div class="media">
+									<div class="pull-left">
+										<img class="media-object" src="comment1.jpg" alt="">
+									</div>
+									<div class="media-body">
+										<div class="media-heading">
+											<h4>Linda Wilson</h4> 
+											<a href="#"><span>4 weeks ago</span><span>Reply</span></a>
+										</div>
+										<p>That quote about intimacy is one of my favorites in the whole book! <span class="label label-primary">New</span></p>
+									</div>
+								</div>
+							</div> <!-- /.blog-comments-content -->
+						</div> <!-- /.blog-post-comments -->
+					</div> <!-- /.col-md-12 -->
 				</div> <!-- /.row -->
+
 				<div class="row">
-                    <div class="col-md-12">
-                        <div class="comment-form">
-                            <h3>Leave a comment</h3>
-                            <div class="widget-inner">
-                            	<form action="#" method="post">
-                                <div class="row">
-                                    <div class="col-md-4">
-                                        <p>
-                                            <label for="name-id">Your Name:</label>
-                                            <input type="text" id="name-id" name="name-id">
-                                        </p>
-                                    </div>
-                                    <div class="col-md-4">
-                                        <p>
-                                            <label for="email-id">Email Address:</label>
-                                            <input type="text" id="email-id" name="email-id">
-                                        </p>
-                                    </div>
-                                </div>
-                                <div class="row">
-                                    <div class="col-md-12">
-                                        <p>
-                                            <label for="comment">Your comment:</label>
-                                            <textarea name="comment" id="comment" rows="5"></textarea>
-                                        </p>
-                                    </div>
-                                </div>
-                                <div class="row">
-                                    <div class="col-md-12">
-                                        <input class="mainBtn" type="submit" name="submit" value="Submit Comment" id="submit">
-                                    </div>
-                                </div>
-                                </form>
-                            </div> <!-- /.widget-inner -->
-                        </div> <!-- /.widget-main -->
-                    </div> <!-- /.col-md-12 -->
-                </div> <!-- /.row -->
+					<div class="col-md-12">
+						<div class="comment-form">
+							<h3>Leave a comment</h3>
+							<div class="widget-inner">
+								<form action="#" method="post">
+									<div class="row">
+										<div class="col-md-4">
+											<p>
+												<label for="name-id">Your Name:</label>
+												<input type="text" id="name-id" name="name-id" required>
+											</p>
+										</div>
+										<div class="col-md-4">
+											<p>
+												<label for="email-id">Email Address:</label>
+												<input type="email" id="email-id" name="email-id">
+											</p>
+										</div>
+									</div>
+									<div class="row">
+										<div class="col-md-12">
+											<p>
+												<label for="comment">Your comment:</label>
+												<textarea name="comment" id="comment" rows="5" required></textarea>
+											</p>
+										</div>
+									</div>
+									<div class="row">
+										<div class="col-md-12">
+											<input class="mainBtn" type="submit" name="submit" value="Submit Comment" id="submit">
+										</div>
+									</div>
+								</form>
+							</div> <!-- /.widget-inner -->
+						</div> <!-- /.comment-form -->
+					</div> <!-- /.col-md-12 -->
+				</div> <!-- /.row -->
 			</div> <!-- /.col-md-8 -->
 
 			<div class="col-md-4">
@@ -344,57 +304,38 @@
 						<h5 class="widget-title">Recent Posts</h5>
 						<div class="last-post clearfix">
 							<div class="thumb pull-left">
-								<a href="#"><img src="blogthumb1.jpg" alt=""></a>
+								<a href="hunger_games.html"><img src="blogthumb1.jpg" alt="The Hunger Games"></a>
 							</div>
 							<div class="content">
-								<span>2</span>
-								<h4><a href="hunger_games.html"></a></h4>
+								<span>Book Review</span>
+								<h4><a href="hunger_games.html">The Hunger Games</a></h4>
 							</div>
 						</div> <!-- /.last-post -->
 						<div class="last-post clearfix">
 							<div class="thumb pull-left">
-								<a href="#"><img src="images/includes/blogthumb2.jpg" alt=""></a>
+								<a href="six_of_crows.html"><img src="blogthumb2.jpg" alt="Six of Crows Duology"></a>
 							</div>
 							<div class="content">
-								<span></span>
-								<h4><a href="six_of_crows.html"></a></h4>
+								<span>Book Review</span>
+								<h4><a href="six_of_crows.html">Six of Crows Duology</a></h4>
 							</div>
 						</div> <!-- /.last-post -->
 						<div class="last-post clearfix">
 							<div class="thumb pull-left">
-								<a href="#"><img src="images/includes/blogthumb3.jpg" alt=""></a>
+								<a href="percyjackson.html"><img src="blogthumb3.jpg" alt="Percy Jackson"></a>
 							</div>
 							<div class="content">
-								<span></span>
-								<h4><a href="evelyn_hugo.html"> </a></h4>
+								<span>Book Review</span>
+								<h4><a href="percyjackson.html">Percy Jackson &amp; the Lightning Thief</a></h4>
 							</div>
 						</div> <!-- /.last-post -->
 					</div> <!-- /.sidebar-widget -->
-					<div class="sidebar-widget">
-						<h5 class="widget-title">Categories</h5>
-						<div class="row categories">
-							<div class="col-md-6">
-								<ul>
-									<li><a href="#"></a></li>
-									<li><a href="#"></a></li>
-									<li><a href="#"></a></li>
-									<li><a href="#"></a></li>
-								</ul>
-							</div>
-							<div class="col-md-6">
-								<ul>
-									<li><a href="#"></a></li>
-									<li><a href="#"></a></li>
-								</ul>
-							</div>
-						</div> <!-- /.row -->
-				
+
+					
 				</div> <!-- /.sidebar -->
 			</div> <!-- /.col-md-4 -->
-
 		</div> <!-- /.row -->
 	</div> <!-- /.container -->	
-
 
 	<footer class="site-footer">
 		<div class="container">
@@ -405,6 +346,10 @@
 							<li><a href="index.html">Home</a></li>
 							<li><a href="portfolio.html">Portfolio</a></li>
 							<li><a href="blog.html">Blog Posts</a></li>
+							<li><a href="percyjackson.html">Percy Jackson</a></li>
+							<li><a href="hunger_games.html">The Hunger Games</a></li>
+							<li><a href="six_of_crows.html">Six of Crows</a></li>
+							<li><a href="evelyn_hugo.html">The Seven Husbands of Evelyn Hugo</a></li>
 							<li><a href="contact.html">Contact</a></li>
 						</ul> <!-- /.footer-menu -->
 					</nav> <!-- /.footer-nav -->
@@ -418,13 +363,26 @@
 		</div> <!-- /.container -->
 	</footer> <!-- /.site-footer -->
 
-	<!-- Scripts -->
+	<!-- Scripts (Root Directory) -->
 	<script src="plugins.min.js"></script>
 	<script src="medigo-custom.min.js"></script>
+	<script src="theme.js"></script>
 	<script src="https://www.youtube.com/iframe_api"></script>
 
 
+	<script>
+		let player;
 
+		function onYouTubeIframeAPIReady() {
+			player = new YT.Player('ytplayer');
+		}
+
+		document.getElementById('playBtn').addEventListener('click', function () {
+			if (player && typeof player.playVideo === 'function') {
+				player.playVideo();   
+			}
+		});
+	</script>
 
 </body>
 </html>

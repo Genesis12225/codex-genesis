@@ -3,57 +3,56 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-	<title>Codex: Genesis Camilo - The Hunger Games</title>
+	<title>Codex: Genesis Camilo- The Hunger Games</title>
 	<meta name="keywords" content="">
 	<meta name="description" content="">
-	<meta name="author" content="templatemo">
+	<meta name="author" content="Genesis Camilo">
 	<!-- 
 	Medigo Template
-	http://templatemo.com
+	http://www.templatemo.com/preview/templatemo_460_medigo
 	-->
 
 	<!-- Google Fonts -->
 	<link href="https://googleapis.com" rel="stylesheet">
 	<link href="https://googleapis.com" rel="stylesheet">
 
-	<!-- Stylesheets (Root Directory) -->
+	<!-- Stylesheets -->
 	<link rel="stylesheet" href="bootstrap.css">
 	<link rel="stylesheet" href="misc.css">
 	<link rel="stylesheet" href="blue-scheme.css">
-	
-	<!-- JavaScripts (Root Directory) -->
-	<script src="jquery-1.10.2.min.js"></script>
-	<script src="jquery-migrate-1.2.1.min.js"></script>
+
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
 	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
-</head>
-<body>
 
-	<div id="popup" class="popup"></div>
+	
 
+	<!-- Mobile Navigation -->
 	<div class="responsive_menu" id="mobileMenu">
 		<ul class="main_menu">
-			<li><a href="index.html">Home</a></li>
+			<li class="active"><a href="index.html">Home</a></li>
 			<li class="has-sub">
 				<a href="#" class="sub-toggle">Portfolio &#9662;</a>
 				<ul class="sub_menu">
-					<li><a href="portfolio.html">Portfolio</a></li>
-					<li><a href="applications.html">BIS 23 Applications</a></li>
+					<li><a href="projects.html">Projects</a></li>
+					
 				</ul>
 			</li>
 			<li class="has-sub">
-				<a href="#" class="sub-toggle">Blog &#9662;</a>
+				<a href="#" class="sub-toggle">Book Reviews &#9662;</a>
 				<ul class="sub_menu">
-					<li><a href="blog.html">Blog</a></li>
-					<li><a href="percyjackson.html">Percy Jackson</a></li>
+					<li><a href="blog.html">All Blog Posts</a></li>
+					<li><a href="percyjackson.html">Percy Jackson &amp; the Lightning Thief</a></li>
 					<li><a href="hunger_games.html">The Hunger Games</a></li>
 					<li><a href="evelyn_hugo.html">The Seven Husbands of Evelyn Hugo</a></li>
 					<li><a href="six_of_crows.html">Six of Crows</a></li>
 				</ul>
 			</li>
+			
 		</ul> <!-- /.main_menu -->
 	</div> <!-- /.responsive_menu -->
 
+	<!-- Desktop Header & Navigation -->
 	<header class="site-header clearfix">
 		<div class="container">
 			<div class="row">
@@ -62,33 +61,35 @@
 						<a href="index.html" class="logo-text">
 							Codex<span>:</span> Genesis Camilo
 						</a>
-					</div>	<!-- /.logo -->
+					</div> <!-- /.logo -->
 
 					<div class="main-navigation pull-right">
-						<nav class="main-nav visible-md visible-lg">
+						<nav class="main-nav visible-md visible-lg" aria-label="Main Navigation">
 							<ul class="sf-menu">
-								<li><a href="index.html">Home</a></li>
-								<li><a href="projects.html">Portfolio &#9662;</a>
+								<li class="active"><a href="index.html">Home</a></li>
+								<li>
+									<a href="portfolio.html">Portfolio &#9662;</a>
 									<ul>
 										<li><a href="projects.html">Projects</a></li>
+										<li><a href="applications.html">BIS 23 Projects</a></li>
 									</ul>
 								</li>
-								<li class="active"><a href="blog.html">Blog &#9662;</a>
+								<li>
+									<a href="blog.html">Book Reviews &#9662;</a>
 									<ul>
-										<li><a href="blog.html">Blog</a></li>
-										<li><a href="percyjackson.html">Percy Jackson Saga</a></li>
-										<li class="active"><a href="hunger_games.html">The Hunger Games Saga</a></li>
+										<li><a href="blog.html">All Blog Posts</a></li>
+										<li><a href="percyjackson.html">Percy Jackson &amp; the Lightning Thief</a></li>
+										<li><a href="hunger_games.html">The Hunger Games</a></li>
 										<li><a href="evelyn_hugo.html">The Seven Husbands of Evelyn Hugo</a></li>
-										<li><a href="six_of_crows.html">Six of Crows Duology</a></li>
+										<li><a href="six_of_crows.html">Six of Crows</a></li>
 									</ul>
 								</li>
-								
 							</ul> <!-- /.sf-menu -->
 						</nav> <!-- /.main-nav -->
 
-						<!-- Responsive menu for tablet and mobiles -->
+						<!-- Responsive menu button for tablet and mobile -->
 						<div class="responsive-navigation visible-sm visible-xs">
-							<a href="#mobileMenu" id="menuToggle" class="menu-toggle-btn">
+							<a href="#mobileMenu" id="menuToggle" class="menu-toggle-btn" aria-label="Toggle Navigation Menu">
 								<i class="fa fa-bars"></i>
 							</a>
 						</div> <!-- /responsive_navigation -->
@@ -97,7 +98,6 @@
 			</div> <!-- /.row -->
 		</div> <!-- /.container -->
 	</header> <!-- /.site-header -->
-
 	<div class="first-widget parallax" id="blogId" 
 		style="background-image: url('my-banner.jpg'); 
 			   background-size: cover; 

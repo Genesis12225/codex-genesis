@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	<title>Codex: Genesis Camilo - Calculator</title>
+	<meta name="keywords" content="">
+	<meta name="description" content="">
+	<meta name="author" content="Genesis Camilo">
+	<!-- 
+	Medigo Template
+	http://www.templatemo.com/preview/templatemo_460_medigo
+	-->
+
+	<!-- Google Fonts -->
+	<link href="https://googleapis.com" rel="stylesheet">
+	<link href="https://googleapis.com" rel="stylesheet">
+
+	<!-- Stylesheets (Root Directory) -->
+	<link rel="stylesheet" href="bootstrap.css">
+	<link rel="stylesheet" href="misc.css">
+	<link rel="stylesheet" href="blue-scheme.css">
+	
+	<!-- JavaScripts (Root Directory) -->
+	<script src="jquery-1.10.2.min.js"></script>
+	<script src="jquery-migrate-1.2.1.min.js"></script>
+
+	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+</head>
+<body>
+
+	<!-- Mobile Navigation -->
+	<div class="responsive_menu" id="mobileMenu">
+		<ul class="main_menu">
+			<li><a href="index.html">Home</a></li>
+			<li class="has-sub">
+				<a href="#" class="sub-toggle">Portfolio &#9662;</a>
+				<ul class="sub_menu">
+					<li><a href="projects.html">BIS 23 Projects</a></li>
+				</ul>
+			</li>
+			<li class="has-sub active">
+				<a href="#" class="sub-toggle">Book Reviews &#9662;</a>
+				<ul class="sub_menu open">
+					<li><a href="blog.html">All Blog Posts</a></li>
+					<li><a href="percyjackson.html">Percy Jackson &amp; the Lightning Thief</a></li>
+					<li><a href="hunger_games.html">The Hunger Games</a></li>
+					<li><a href="evelyn_hugo.html">The Seven Husbands of Evelyn Hugo</a></li>
+					<li><a href="six_of_crows.html">Six of Crows</a></li>
+				</ul>
+			</li>
+			<li><a href="contact.html">Contact</a></li>
+		</ul> <!-- /.main_menu -->
+	</div> <!-- /.responsive_menu -->
+
+	<!-- Desktop Header & Navigation -->
+	<header class="site-header clearfix">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="pull-left logo">
+						<a href="index.html" class="logo-text">
+							Codex<span>:</span> Genesis Camilo
+						</a>
+					</div> <!-- /.logo -->
+
+					<div class="main-navigation pull-right">
+						<nav class="main-nav visible-md visible-lg" aria-label="Main Navigation">
+							<ul class="sf-menu">
+								<li><a href="index.html">Home</a></li>
+								<li>
+									<a href="projects.html">Portfolio &#9662;</a>
+									<ul>
+										<li><a href="projects.html">BIS 23 Projects</a></li>
+									</ul>
+								</li>
+								<li class="active">
+									<a href="blog.html">Book Reviews &#9662;</a>
+									<ul>
+										<li><a href="blog.html">All Blog Posts</a></li>
+										<li><a href="percyjackson.html">Percy Jackson &amp; the Lightning Thief</a></li>
+										<li><a href="hunger_games.html">The Hunger Games</a></li>
+										<li><a href="evelyn_hugo.html">The Seven Husbands of Evelyn Hugo</a></li>
+										<li><a href="six_of_crows.html">Six of Crows</a></li>
+									</ul>
+								</li>
+							</ul> 
+						</nav> 
+
+						<!-- Responsive menu button for tablet and mobile -->
+						<div class="responsive-navigation visible-sm visible-xs">
+							<a href="#mobileMenu" id="menuToggle" class="menu-toggle-btn" aria-label="Toggle Navigation Menu">
+								<i class="fa fa-bars"></i>
+							</a>
+						</div> <!-- /responsive_navigation -->
+					</div> <!-- /.main-navigation -->
+				</div> <!-- /.col-md-12 -->
+			</div> <!-- /.row -->
+		</div> <!-- /.container -->
+	</header> <!-- /.site-header -->
+
+<body>
+    <h1 style="text-align: center;">Javascript Calculator</h1>
+    <div>
+        <h3>Description:</h4>
+            <p>This app was created with HTML, CSS and Javascript. HTML is what you see and how the form was created, CSS is the styling, and Javascript was use to calculate the miles per gallon that was input in the form and use the EventListener to wait until the user click the button afte inputing the information for Javasscript to process the input and solve it.</p>
+      
+           
+            
+
+       
+    </div>
+    <div class="calculator-container">
+
+<h2 style="text-align: center; font-size: large;">MPG Calculator</h2>
+<div style="text-align: center;"><img src="calculator_logo.png" alt="Calculator Logo" width="120"></div>
+        <label for="milesTraveled">Miles Travel?:</label>
+        <input type="number" id="miles" placeholder="Miles Traveled" min="0">
+
+        <label for="gallonsUsed">Gallons of Gas:</label>
+        <input type="number" id="gallons" placeholder="Gallons of Gas Use" min="0" step="0.1">
+        
+        <button id="calculateBtn">Calculate MPG</button>
+        <div id="result"></div>
+        <!--Script-->
+        <script>
+            document.getElementById("calculateBtn").addEventListener("click", function() {
+                const miles = parseFloat(document.getElementById("miles").value);
+                const gallons = parseFloat(document.getElementById("gallons").value);
+                const resultBox = document.getElementById("result");
+        
+               //It is what will show if the person does not write a valid number for miles or gallons
+                if (isNaN(miles) || miles <= 0) {
+                    resultBox.textContent = "Please enter a valid number of miles.";
+                    resultBox.className = "error";
+                    return;
+                }
+        
+                if (isNaN(gallons) || gallons <= 0) {
+                    resultBox.textContent = "Please enter a valid number of gallons.";
+                    resultBox.className = "error";
+                    return;
+                }
+        
+                
+                const mpg = miles / gallons;
+        
+                resultBox.textContent = "Miles per gallon: " + mpg.toFixed(2)
+                resultBox.className = "success";
+            });
+        </script>
+    
+    </div>
+    <!-- Scripts -->
+	<script src="plugins.min.js"></script>
+	<script src="medigo-custom.min.js"></script>
+	<script src="https://www.youtube.com/iframe_api"></script>
+    
+	<footer class="site-footer">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<nav class="footer-nav clearfix">
+						<ul class="footer-menu">
+							<li><a href="index.html">Home</a></li>
+							<li><a href="projects.html">Projects</a></li>
+							<li><a href="blog.html">Blog Posts</a></li>
+						</ul> <!-- /.footer-menu -->
+					</nav> <!-- /.footer-nav -->
+				</div> <!-- /.col-md-12 -->
+			</div> <!-- /.row -->
+			<div class="row">
+				<div class="col-md-12">
+					<p class="copyright-text">Copyright &copy; 2026 Codex: Genesis Camilo</p>
+				</div> <!-- /.col-md-12 -->
+			</div> <!-- /.row -->
+		</div> <!-- /.container -->
+	</footer> <!-- /.site-footer -->
+
+	<!-- Scripts -->
+	<script src="plugins.min.js"></script>
+	<script src="medigo-custom.min.js"></script>
+	<script src="https://www.youtube.com/iframe_api"></script>
+
+
+
+
+</body>
+</html>

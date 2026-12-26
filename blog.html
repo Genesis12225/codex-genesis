@@ -3,100 +3,102 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-	<title>Codex: Genesis Camilo-Blog</title>
-    <meta name="keywords" content="">
-	<meta name="description" content="">
-    <meta name="author" content="templatemo">
-    <!-- 
+	<title>Codex: Genesis Camilo - Blog</title>
+	<meta name="keywords" content="Codex, Genesis Camilo, Book Reviews, Blog">
+	<meta name="description" content="Book reviews and reading recommendations by Genesis Camilo on Codex.">
+	<meta name="author" content="Genesis Camilo">
+	<!-- 
 	Medigo Template
 	http://www.templatemo.com/preview/templatemo_460_medigo
-    -->
+	-->
 
-	<!-- Stylesheets -->
+	<!-- Google Fonts -->
+	<link href="https://googleapis.com" rel="stylesheet">
+	<link href="https://googleapis.com" rel="stylesheet">
+
+	<!-- Stylesheets (Root Directory) -->
 	<link rel="stylesheet" href="bootstrap.css">
 	<link rel="stylesheet" href="misc.css">
 	<link rel="stylesheet" href="blue-scheme.css">
-	
-	<!-- JavaScripts -->
-	
 
-	<link rel="shortcut icon" href="" type="x-icon" />
+	<!-- JavaScripts (Root Directory) -->
+	<script src="jquery-1.10.2.min.js"></script>
+	<script src="jquery-migrate-1.2.1.min.js"></script>
 
+	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
 </head>
 <body>
 
-
-	<div class="responsive_menu">
-        <ul class="main_menu">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="#">Portfolio</a>
-            	<ul>
-            		<li><a href="portfolio.html">Portfolio</a></li>
-            		
-            		<li><a href="project-slideshow.html">BIS 23 Projects</a></li>
-            	</ul>
-            </li>
-            <li><a href="#">Blog</a>
-				<ul>
-					<li><a href="blog.html">Blog</a></li>
-					<li><a href="percyjackson.html">Percy Jackson</a></li>
+	<!-- Mobile Navigation -->
+	<div class="responsive_menu" id="mobileMenu">
+		<ul class="main_menu">
+			<li><a href="index.html">Home</a></li>
+			<li class="has-sub">
+				<a href="#" class="sub-toggle">Portfolio &#9662;</a>
+				<ul class="sub_menu">
+					<li><a href="portfolio.html">All Portfolio Work</a></li>
+					<li><a href="applications.html">BIS 23 Applications</a></li>
 				</ul>
-            </li>
-           
-            <li><a href="contact.html">Contact</a></li>
-        </ul> <!-- /.main_menu -->
-    </div> <!-- /.responsive_menu -->
+			</li>
+			<li class="has-sub active">
+				<a href="#" class="sub-toggle">Book Reviews &#9662;</a>
+				<ul class="sub_menu open">
+					<li class="active"><a href="blog.html">All Blog Posts</a></li>
+					<li><a href="percyjackson.html">Percy Jackson &amp; the Lightning Thief</a></li>
+					<li><a href="hunger_games.html">The Hunger Games</a></li>
+					<li><a href="evelyn_hugo.html">The Seven Husbands of Evelyn Hugo</a></li>
+					<li><a href="six_of_crows.html">Six of Crows</a></li>
+				</ul>
+			</li>
+			<li><a href="contact.html">Contact</a></li>
+		</ul> <!-- /.main_menu -->
+	</div> <!-- /.responsive_menu -->
+
+	<!-- Desktop Header & Navigation -->
 	<header class="site-header clearfix">
 		<div class="container">
-
 			<div class="row">
-
 				<div class="col-md-12">
-
 					<div class="pull-left logo">
-						<a href="index.html">
-							<img src="" alt="Codex">
+						<a href="index.html" class="logo-text">
+							Codex<span>:</span> Genesis Camilo
 						</a>
-					</div>	<!-- /.logo -->
+					</div> <!-- /.logo -->
 
 					<div class="main-navigation pull-right">
-
-						<nav class="main-nav visible-md visible-lg">
+						<nav class="main-nav visible-md visible-lg" aria-label="Main Navigation">
 							<ul class="sf-menu">
 								<li><a href="index.html">Home</a></li>
-					            <li><a href="#">Portfolio</a>
-					            	<ul>
-					            		<li><a href="portfolio.html">Portfolio</a></li>
-					            		<li><a href="project-slideshow.html">BIS 23 Projects</a></li>
-					            	</ul>
-					            </li>
-					            <li class="active"><a href="blog.html">Blog</a>
+								<li>
+									<a href="portfolio.html">Portfolio &#9662;</a>
 									<ul>
-										<li><a href="blog.html">Blog</a></li>
-										<li class="active"><a href="percyjackson.html">Percy Jackson and the Lighning Thief</a></li>
-                                        <li class="active"><a href="hunger_games.html">The Hunger Games</a></li>
-                                        <li class="active"><a href="evelyn_hugo.html">The Seven Husbands of Evenlyn Hugo</a></li>
-                                        <li class="active"><a href="six_of_crows.html">Six of Crows Duology</a></li>
-                                    </ul>
-					            </li>
-		
-					            <li><a href="contact.html">Contact</a></li>
+										<li><a href="portfolio.html">All Portfolio Work</a></li>
+										<li><a href="project-slideshow.html">BIS 23 Projects</a></li>
+									</ul>
+								</li>
+								<li class="active">
+									<a href="blog.html">Book Reviews &#9662;</a>
+									<ul>
+										<li class="active"><a href="blog.html">All Blog Posts</a></li>
+										<li><a href="percyjackson.html">Percy Jackson &amp; the Lightning Thief</a></li>
+										<li><a href="hunger_games.html">The Hunger Games</a></li>
+										<li><a href="evelyn_hugo.html">The Seven Husbands of Evelyn Hugo</a></li>
+										<li><a href="six_of_crows.html">Six of Crows Duology</a></li>
+									</ul>
+								</li>
+								<li><a href="contact.html">Contact</a></li>
 							</ul> <!-- /.sf-menu -->
 						</nav> <!-- /.main-nav -->
 
-						<!-- This one in here is responsive menu for tablet and mobiles -->
-					    <div class="responsive-navigation visible-sm visible-xs">
-					        <a href="#nogo" class="menu-toggle-btn">
-					            <i class="fa fa-bars"></i>
-					        </a>
-					    </div> <!-- /responsive_navigation -->
-
+						<!-- Responsive menu button for tablet and mobile -->
+						<div class="responsive-navigation visible-sm visible-xs">
+							<a href="#mobileMenu" id="menuToggle" class="menu-toggle-btn" aria-label="Toggle Navigation Menu">
+								<i class="fa fa-bars"></i>
+							</a>
+						</div> <!-- /responsive_navigation -->
 					</div> <!-- /.main-navigation -->
-
 				</div> <!-- /.col-md-12 -->
-
 			</div> <!-- /.row -->
-
 		</div> <!-- /.container -->
 	</header> <!-- /.site-header -->
 
@@ -117,93 +119,140 @@
 
 	<div class="container">	
 		<div class="row">
-
 			<div class="col-md-8 blog-posts">
 				<div class="row">
 					<div class="col-md-12">
+						<!-- Post 1: Percy Jackson -->
 						<div class="post-blog">
 							<div class="blog-image">
 								<a href="percyjackson.html">
-									<img src="" alt="">
+									<img src="percy1.png" alt="Percy Jackson and the Lightning Thief">
 								</a>
 							</div> <!-- /.blog-image -->
 							<div class="blog-content">
-								<span class="meta-date"><a href="#"></a></span>
-								<span class="meta-comments"><a href="#"></a></span>
+								<span class="meta-date"><a href="#">10 Sep 2026</a></span>
+								<span class="meta-comments"><a href="percyjackson.html#comments">Comments</a></span>
 								<span class="meta-author"><a href="index.html">Genesis Camilo</a></span>
-								<h3><a href="percyjackson.html">Codex Presents Percy Jackson and the Lightning Thief</a></h3>
-								<p class="light-text">This is my first review and it is of a book that have a great influence of my love for reading and learning different things. If you are interested <a href="blog-single.html">Continue Reading...</a></p>
+								<h3><a href="percyjackson.html">Codex Presents: Percy Jackson and the Lightning Thief</a></h3>
+								<p class="light-text">This is my first review, and it is of a book that had a great influence on my love for reading and learning different things. If you are interested, <a href="percyjackson.html">Continue Reading...</a></p>
 							</div> <!-- /.blog-content -->
 						</div> <!-- /.post-blog -->
-						<div class="post-blog">
-							<div class="blog-image">
-								<a href="percyjackson.html">
-									<img src="" alt="">
-								</a>
-							</div> <!-- /.blog-image -->
-							<div class="blog-content">
-								<span class="meta-date"><a href="#"></a></span>
-								<span class="meta-comments"><a href="#"></a></span>
-								<span class="meta-author"><a href="index.html">Genesis Camilo</a></span>
-								<h3><a href="six_of_crows.html">Codex Presents Six of Crows</a></h3>
-								<p class="light-text"> This is a review of one my favorite books and I am trill to present it and review it with you. If you are interest please <a href="six_of_crows.html">Continue Reading...</a></p>
-							</div> <!-- /.blog-content -->
-						</div> <!-- /.post-blog -->
+
+						<!-- Post 2: Six of Crows -->
 						<div class="post-blog">
 							<div class="blog-image">
 								<a href="six_of_crows.html">
-									<img src="" alt="">
+									<img src="img1.jpg" alt="Six of Crows">
 								</a>
 							</div> <!-- /.blog-image -->
 							<div class="blog-content">
-								<span class="meta-date"><a href="#"></a></span>
-								<span class="meta-comments"><a href="#"></a></span>
+								<span class="meta-date"><a href="#">20 Oct 2026</a></span>
+								<span class="meta-comments"><a href="six_of_crows.html#blog-comments">Comments</a></span>
 								<span class="meta-author"><a href="index.html">Genesis Camilo</a></span>
-								<h3><a href="hunger_games.html">Codex Presents The Hunger Gamess</a></h3>
-								<p class="light-text"> The Hunger Games is a what if type of story where if you think it enough you could see how things could go wrong. If you are interest please <a href="hunger_games.html">Continue Reading...</a></p>
+								<h3><a href="six_of_crows.html">Codex Presents: Six of Crows</a></h3>
+								<p class="light-text">This is a review of one of my favorite books, and I am thrilled to present and review it with you. If you are interested, please <a href="six_of_crows.html">Continue Reading...</a></p>
 							</div> <!-- /.blog-content -->
 						</div> <!-- /.post-blog -->
+
+						<!-- Post 3: The Hunger Games -->
 						<div class="post-blog">
 							<div class="blog-image">
-								<a href="evelyn_hugo.html">
-									<img src="" alt="">
+								<a href="hunger_games.html">
+									<img src="img2.jpg" alt="The Hunger Games">
 								</a>
 							</div> <!-- /.blog-image -->
 							<div class="blog-content">
-								<span class="meta-date"><a href="#"></a></span>
-								<span class="meta-comments"><a href="#"></a></span>
+								<span class="meta-date"><a href="#">20 Sep 2026</a></span>
+								<span class="meta-comments"><a href="hunger_games.html#blog-comments">Comments</a></span>
 								<span class="meta-author"><a href="index.html">Genesis Camilo</a></span>
-								<h3><a href="evelyn_hugo.html">Codex Presents The Seven Husbands of Evelyn Hugo </a></h3>
-								<p class="light-text"> The book the The Seven Husbands of Evelyn Hugo become a smashing success with young adults because it is a story that talks about the conflict LGBTQ+ and immigrants have to overcome to accomplish success. I really love reading this book for this review. If you are interest please <a href="evelyn_hugo.html">Continue Reading...</a></p>
+								<h3><a href="hunger_games.html">Codex Presents: The Hunger Games</a></h3>
+								<p class="light-text">The Hunger Games is a "what if" type of story where, if you think about it enough, you can see how things could go wrong. If you are interested, please <a href="hunger_games.html">Continue Reading...</a></p>
 							</div> <!-- /.blog-content -->
 						</div> <!-- /.post-blog -->
+
+						<!-- Post 4: The Seven Husbands of Evelyn Hugo -->
 						<div class="post-blog">
 							<div class="blog-image">
 								<a href="evelyn_hugo.html">
-									<img src="" alt="">
+									<img src="img3.jpg" alt="The Seven Husbands of Evelyn Hugo">
 								</a>
 							</div> <!-- /.blog-image -->
+							<div class="blog-content">
+								<span class="meta-date"><a href="#">28 Oct 2026</a></span>
+								<span class="meta-comments"><a href="evelyn_hugo.html#blog-comments">Comments</a></span>
+								<span class="meta-author"><a href="index.html">Genesis Camilo</a></span>
+								<h3><a href="evelyn_hugo.html">Codex Presents: The Seven Husbands of Evelyn Hugo</a></h3>
+								<p class="light-text">The Seven Husbands of Evelyn Hugo became a smashing success with young adults because it talks about the conflicts LGBTQ+ people and immigrants have had to overcome to achieve success. I really loved reading this book for this review. If you are interested, please <a href="evelyn_hugo.html">Continue Reading...</a></p>
+							</div> <!-- /.blog-content -->
 						</div> <!-- /.post-blog -->
 					</div> <!-- /.col-md-12 -->
+
 					<div class="col-md-12">
 						<ul class="pages">
 							<li><a href="#" class="active">1</a></li>
 							<li><a href="#">2</a></li>
+						</ul>
 					</div> <!-- /.col-md-12 -->
 				</div> <!-- /.row -->
 			</div> <!-- /.col-md-8 -->
 
-		
+			<!-- Sidebar -->
+			<div class="col-md-4">
+				<div class="sidebar">
+					<div class="sidebar-widget">
+						<h5 class="widget-title">Recent Posts</h5>
+						<div class="last-post clearfix">
+							<div class="thumb pull-left">
+								<a href="percyjackson.html"><img src="blogthumb1.jpg" alt="Percy Jackson"></a>
+							</div>
+							<div class="content">
+								<span>Book Review</span>
+								<h4><a href="percyjackson.html">Percy Jackson &amp; the Lightning Thief</a></h4>
+							</div>
 						</div> <!-- /.last-post -->
+						<div class="last-post clearfix">
+							<div class="thumb pull-left">
+								<a href="hunger_games.html"><img src="blogthumb2.jpg" alt="The Hunger Games"></a>
+							</div>
+							<div class="content">
+								<span>Book Review</span>
+								<h4><a href="hunger_games.html">The Hunger Games</a></h4>
+							</div>
+						</div> <!-- /.last-post -->
+						<div class="last-post clearfix">
+							<div class="thumb pull-left">
+								<a href="evelyn_hugo.html"><img src="blogthumb3.jpg" alt="The Seven Husbands of Evelyn Hugo"></a>
+							</div>
+							<div class="content">
+								<span>Book Review</span>
+								<h4><a href="evelyn_hugo.html">The Seven Husbands of Evelyn Hugo</a></h4>
+							</div>
+						</div> <!-- /.last-post -->
+					</div> <!-- /.sidebar-widget -->
+
+					<div class="sidebar-widget">
+						<h5 class="widget-title">Categories</h5>
+						<div class="row categories">
+							<div class="col-md-6">
+								<ul>
+									<li><a href="#">Fantasy</a></li>
+									<li><a href="#">Dystopian</a></li>
+									<li><a href="#">Historical Fiction</a></li>
+									<li><a href="#">Young Adult</a></li>
+								</ul>
+							</div>
+							<div class="col-md-6">
+								<ul>
+									<li><a href="#">Book Reviews</a></li>
+									<li><a href="#">Adaptations</a></li>
+								</ul>
+							</div>
+						</div> <!-- /.row -->
 					</div> <!-- /.sidebar-widget -->
 				</div> <!-- /.sidebar -->
 			</div> <!-- /.col-md-4 -->
-
 		</div> <!-- /.row -->
 	</div> <!-- /.container -->	
-
-	
-
 
 	<footer class="site-footer">
 		<div class="container">
@@ -213,8 +262,11 @@
 						<ul class="footer-menu">
 							<li><a href="index.html">Home</a></li>
 							<li><a href="portfolio.html">Portfolio</a></li>
-							<li><a href="projects.html">Projects</a></li>
 							<li><a href="blog.html">Blog Posts</a></li>
+							<li><a href="percyjackson.html">Percy Jackson</a></li>
+							<li><a href="hunger_games.html">The Hunger Games</a></li>
+							<li><a href="six_of_crows.html">Six of Crows</a></li>
+							<li><a href="evelyn_hugo.html">The Seven Husbands of Evelyn Hugo</a></li>
 							<li><a href="contact.html">Contact</a></li>
 						</ul> <!-- /.footer-menu -->
 					</nav> <!-- /.footer-nav -->
@@ -228,9 +280,9 @@
 		</div> <!-- /.container -->
 	</footer> <!-- /.site-footer -->
 
-	<!-- Scripts -->
+	<!-- Scripts (Root Directory) -->
 	<script src="plugins.min.js"></script>
 	<script src="medigo-custom.min.js"></script>
-	<script src="https://www.youtube.com/iframe_api"></script>
+	<script src="theme.js"></script>
 </body>
 </html>
