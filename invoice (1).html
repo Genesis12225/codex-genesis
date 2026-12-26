@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impove Invoice</title>
+    <link rel="stylesheet" href="invoice.css">
+</head>
+
+<body>
+
+<div class="invoice-container">
+
+    <header class="invoice-header">
+        <h1>CODEX</h1>
+        <p>123 Grand Concourse<br>
+        Phone: (555) 123-4567<br>
+        Email: info@company.com</p>
+    </header>
+
+    <!-- Invoice Info -->
+    <section class="invoice-info">
+        <div>
+            <label>Invoice Date:</label>
+            <input type="date" id="invoiceDate">
+        </div>
+        <div>
+            <label>Invoice #:</label>
+            <input type="text" id="invoiceNumber" placeholder="000123">
+        </div>
+    </section>
+
+    <!-- Customer Info -->
+    <section class="bill-to">
+        <h3>Bill To</h3>
+        <input type="text" id="customerName" placeholder="Customer Name">
+        <input type="text" id="customerAddress" placeholder="Customer Address">
+        <input type="text" id="customerPhone" placeholder="Phone Number">
+    </section>
+
+    <!-- For -->
+    <section class="for-section">
+        <h3>For</h3>
+        <input type="text" id="serviceDescription" placeholder="Description of service or project">
+    </section>
+
+    <!-- Item Table -->
+    <table class="invoice-table">
+        <thead>
+            <tr>
+                <th>Description</th>
+                <th>Amount ($)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><input type="text" class="item-desc" placeholder="Item 1"></td>
+                <td><input type="number" class="item-amount" value="0"></td>
+            </tr>
+            <tr>
+                <td><input type="text" class="item-desc" placeholder="Item 2"></td>
+                <td><input type="number" class="item-amount" value="0"></td>
+            </tr>
+            <tr>
+                <td><input type="text" class="item-desc" placeholder="Item 3"></td>
+                <td><input type="number" class="item-amount" value="0"></td>
+            </tr>
+        </tbody>
+    </table>
+
+  
+    <section class="extra-costs">
+        <label>Tax Rate (%):</label>
+        <input type="number" id="taxRate" value="8.875">
+
+        <label>Other Costs ($):</label>
+        <input type="number" id="otherCosts" value="0">
+    </section>
+
+    <!-- Totals -->
+    <section class="totals">
+        <div><label>Subtotal:</label><span id="subtotal">$0.00</span></div>
+        <div><label>Tax:</label><span id="taxAmount">$0.00</span></div>
+        <div class="grand-total"><label>Total:</label><span id="totalAmount">$0.00</span></div>
+    </section>
+
+    <footer class="invoice-footer">
+        <p>Thank you for your business!</p>
+        <p>Please contact us if you have any questions about this invoice.</p>
+    </footer>
+
+</div>
+
+<script src="invoice.js"></script>
+
+</body>
+</html>
