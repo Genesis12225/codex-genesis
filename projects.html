@@ -3,37 +3,119 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-	<title>Codex: Genesis Camilo</title>
+	<title>Codex: Genesis Camilo - Projects</title>
 	<meta name="keywords" content="">
 	<meta name="description" content="">
 	<meta name="author" content="Genesis Camilo">
 	<!-- 
 	Medigo Template
-	http://www.templatemo.com/preview/templatemo_460_medigo
+	http://templatemo.com
 	-->
-
-	<!-- Google Fonts -->
-	<link href="https://googleapis.com" rel="stylesheet">
 
 	<!-- Stylesheets -->
 	<link rel="stylesheet" href="bootstrap.css">
 	<link rel="stylesheet" href="misc.css">
 	<link rel="stylesheet" href="blue-scheme.css">
 
-	<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+	<!-- JavaScripts -->
+	<script src="jquery-1.10.2.min.js"></script>
+	<script src="jquery-migrate-1.2.1.min.js"></script>
 
-	<link rel="shortcut icon" href="" type="image/x-icon" />
+	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+
+	<style>
+		.projects-section {
+			padding: 40px 0 60px 0;
+		}
+		.projects-section h1 {
+			text-align: center;
+			margin-bottom: 35px;
+			color: #0f172a;
+			font-weight: 700;
+		}
+		.work-card {
+			display: flex;
+			flex-direction: column;
+			justify-content: space-between;
+			height: 290px;
+			background-color: #f8fafc;
+			border: 1px solid #cbd5e1;
+			border-radius: 12px;
+			padding: 22px;
+			margin-bottom: 30px;
+			box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+			transition: transform 0.2s ease, box-shadow 0.2s ease;
+		}
+		.work-card:hover {
+			transform: translateY(-4px);
+			box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
+		}
+		.work-card-top {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			margin-bottom: 12px;
+		}
+		.work-number {
+			font-size: 0.85rem;
+			font-weight: 700;
+			color: #2563eb;
+			background-color: #dbeafe;
+			padding: 3px 10px;
+			border-radius: 999px;
+		}
+		.work-category {
+			font-size: 0.8rem;
+			font-weight: 600;
+			color: #475569;
+			text-transform: uppercase;
+			letter-spacing: 0.5px;
+		}
+		.work-card h3 {
+			margin: 0 0 10px 0;
+			font-size: 1.25rem;
+			font-weight: 700;
+			color: #0f172a;
+		}
+		.work-card p {
+			font-size: 0.92rem;
+			color: #334155;
+			line-height: 1.5;
+			margin-bottom: 16px;
+			overflow: hidden;
+		}
+		.work-btn {
+			display: inline-block;
+			text-align: center;
+			width: 100%;
+			padding: 10px 14px;
+			background-color: #2563eb;
+			color: #ffffff !important;
+			font-weight: 600;
+			font-size: 0.95rem;
+			border-radius: 8px;
+			text-decoration: none !important;
+			transition: background-color 0.2s ease;
+		}
+		.work-btn:hover {
+			background-color: #1d4ed8;
+		}
+		.work-btn.disabled {
+			background-color: #94a3b8;
+			pointer-events: none;
+		}
+	</style>
 </head>
 <body>
 
 	<!-- Mobile Navigation -->
 	<div class="responsive_menu" id="mobileMenu">
 		<ul class="main_menu">
-			<li class="active"><a href="index.html">Home</a></li>
-			<li class="has-sub">
+			<li><a href="index.html">Home</a></li>
+			<li class="has-sub active">
 				<a href="#" class="sub-toggle">Portfolio ▾</a>
-				<ul class="sub_menu">
-					<li><a href="projects.html">Projects</a></li>
+				<ul class="sub_menu open">
+					<li class="active"><a href="projects.html">Projects</a></li>
 				</ul>
 			</li>
 			<li class="has-sub">
@@ -63,11 +145,11 @@
 					<div class="main-navigation pull-right">
 						<nav class="main-nav visible-md visible-lg" aria-label="Main Navigation">
 							<ul class="sf-menu">
-								<li class="active"><a href="index.html">Home</a></li>
-								<li>
+								<li><a href="index.html">Home</a></li>
+								<li class="active">
 									<a href="portfolio.html">Portfolio ▾</a>
 									<ul>
-										<li><a href="projects.html">Projects</a></li>
+										<li class="active"><a href="projects.html">Projects</a></li>
 									</ul>
 								</li>
 								<li>
@@ -104,153 +186,191 @@
 		</div>
 	</div>
 
-	<div class="container">
+	<main class="container projects-section">
 		<h1>Class Works Done in the Semester</h1>
-		<div class="table-responsive">
-			<table class="table table-bordered">
-				<thead>
-					<tr>
-						<th>1</th>
-						<th>2</th>
-						<th>3</th>
-						<th>4</th>
-						<th>5</th>
-						<th>6</th>
-						<th>7</th>
-						<th>8</th>
-						<th>9</th>
-						<th>10</th>
-						<th>11</th>
-						<th>12</th>
-					</tr>
-				</thead>
-				<tbody>
-					<tr>
-						<td>Coding Exercise</td>
-						<td>Creating a Budget</td>
-						<td>Creating Nav Bar</td>
-						<td>Complete JavaScript Coding Assignment</td>
-						<td>Improving AI Responses with Risen Part 1</td>
-						<td>MPG Calculator</td>
-						<td>Mortgage</td>
-						<td>Front End Form</td>
-						<td>Back End Form</td>
-						<td>Exercise in E-Book page 521</td>
-						<td>TBD</td>
-						<td>TBD</td>
-					</tr>
-					<tr>
-						<td><a href="index1-2(6).html">See</a></td>
-						<td><a href="WorkStation_Budget.docx">Download</a></td>
-						<td><a href="index.html">See</a></td>
-						<td><a href="Screen Shot 2026-10-28 at 4.13.48 PM.png">Download</a></td>
-						<td>—</td>
-						<td><a href="calculator.html">See</a></td>
-						<td><a href="mortgage.html">See</a></td>
-						<td><a href="invoice2.html">See</a></td>
-						<td><a href="invoice.html">See</a></td>
-						<td><a href="archive.zip">Download</a></td>
-						<td>—</td>
-						<td>—</td>
-					</tr>
-				</tbody>
-			</table>
-		</div>
-	</div>
 
-	<div class="container">
 		<div class="row">
 
-			<!-- Project Card 1 -->
+			<!-- Card 1 -->
 			<div class="col-md-4 col-sm-6">
-				<div class="portfolio-post">
-					<div class="thumb-post">
-						<div class="overlay">
-							<div class="overlay-inner">
-								<div class="portfolio-infos">
-									<span class="meta-category">JavaScript</span>
-									<h3 class="portfolio-title">
-										<a href="calculator.html">MPG Calculator</a>
-									</h3>
-									<p>It is an MPG calculator made using an editor and integrating HTML, CSS, and JavaScript. JavaScript processes the input after using getElementById to retrieve the information, addEventListener, and functions to calculate the answer.</p>
-								</div>
-							</div>
+				<div class="work-card">
+					<div>
+						<div class="work-card-top">
+							<span class="work-number">#1</span>
+							<span class="work-category">HTML / CSS</span>
 						</div>
-						<img src="" alt="MPG Calculator Project">
+						<h3>Coding Exercise</h3>
+						<p>Foundational HTML and CSS webpage layout exercise completed in class.</p>
 					</div>
+					<a href="index1-2(6).html" class="work-btn">See Project</a>
 				</div>
 			</div>
 
-			<!-- Project Card 2 -->
+			<!-- Card 2 -->
 			<div class="col-md-4 col-sm-6">
-				<div class="portfolio-post">
-					<div class="thumb-post">
-						<div class="overlay">
-							<div class="overlay-inner">
-								<div class="portfolio-infos">
-									<span class="meta-category">HTML / CSS</span>
-									<h3 class="portfolio-title">
-										<a href="invoice2.html">Front End Form</a>
-									</h3>
-									<p>The project is the front-end part of an invoice where you use HTML and CSS to write and style the page.</p>
-								</div>
-							</div>
+				<div class="work-card">
+					<div>
+						<div class="work-card-top">
+							<span class="work-number">#2</span>
+							<span class="work-category">Document</span>
 						</div>
-						<img src="" alt="Front End Form Project">
+						<h3>Creating a Budget</h3>
+						<p>Workstation budget planning document detailing hardware and software costs.</p>
 					</div>
+					<a href="WorkStation_Budget.docx" class="work-btn">Download File</a>
 				</div>
 			</div>
 
-			<!-- Project Card 3 -->
+			<!-- Card 3 -->
 			<div class="col-md-4 col-sm-6">
-				<div class="portfolio-post">
-					<div class="thumb-post">
-						<div class="overlay">
-							<div class="overlay-inner">
-								<div class="portfolio-infos">
-									<span class="meta-category">JavaScript</span>
-									<h3 class="portfolio-title">
-										<a href="invoice.html">Make Invoice Interactive</a>
-									</h3>
-									<p>Create an interactive invoice with JavaScript that lets you input your information and processes the input to calculate the total owed to the company or individual.</p>
-								</div>
-							</div>
+				<div class="work-card">
+					<div>
+						<div class="work-card-top">
+							<span class="work-number">#3</span>
+							<span class="work-category">HTML / CSS</span>
 						</div>
-						<img src="" alt="Interactive Invoice Project">
+						<h3>Creating Nav Bar</h3>
+						<p>Responsive desktop and mobile navigation bar built for the main portfolio site.</p>
 					</div>
+					<a href="index.html" class="work-btn">See Project</a>
 				</div>
 			</div>
 
-			<!-- Project Card 4 -->
+			<!-- Card 4 -->
 			<div class="col-md-4 col-sm-6">
-				<div class="portfolio-post">
-					<div class="thumb-post">
-						<div class="overlay">
-							<div class="overlay-inner">
-								<div class="portfolio-infos">
-									<span class="meta-category">JavaScript</span>
-									<h3 class="portfolio-title">
-										<a href="mortgage.html">Mortgage</a>
-									</h3>
-									<p>Create an app that calculates someone's mortgage using JavaScript.</p>
-								</div>
-							</div>
+				<div class="work-card">
+					<div>
+						<div class="work-card-top">
+							<span class="work-number">#4</span>
+							<span class="work-category">JavaScript</span>
 						</div>
-						<img src="" alt="Mortgage Calculator Project">
+						<h3>JavaScript Coding Assignment</h3>
+						<p>Completed JavaScript coding assignment with output screenshot verification.</p>
 					</div>
+					<a href="Screen Shot 2026-10-28 at 4.13.48 PM.png" class="work-btn">Download Screenshot</a>
+				</div>
+			</div>
+
+			<!-- Card 5 -->
+			<div class="col-md-4 col-sm-6">
+				<div class="work-card">
+					<div>
+						<div class="work-card-top">
+							<span class="work-number">#5</span>
+							<span class="work-category">AI / Prompting</span>
+						</div>
+						<h3>Improving AI Responses (RISEN Part 1)</h3>
+						<p>Structured prompt engineering exercise applying the RISEN framework.</p>
+					</div>
+					<a href="#" class="work-btn disabled">Link Coming Soon</a>
+				</div>
+			</div>
+
+			<!-- Card 6 -->
+			<div class="col-md-4 col-sm-6">
+				<div class="work-card">
+					<div>
+						<div class="work-card-top">
+							<span class="work-number">#6</span>
+							<span class="work-category">JavaScript</span>
+						</div>
+						<h3>MPG Calculator</h3>
+						<p>Interactive miles-per-gallon calculator using HTML, CSS, getElementById, and event listeners.</p>
+					</div>
+					<a href="calculator.html" class="work-btn">See Project</a>
+				</div>
+			</div>
+
+			<!-- Card 7 -->
+			<div class="col-md-4 col-sm-6">
+				<div class="work-card">
+					<div>
+						<div class="work-card-top">
+							<span class="work-number">#7</span>
+							<span class="work-category">JavaScript</span>
+						</div>
+						<h3>Mortgage Calculator</h3>
+						<p>Dynamic JavaScript app that calculates monthly mortgage payments from user inputs.</p>
+					</div>
+					<a href="mortgage.html" class="work-btn">See Project</a>
+				</div>
+			</div>
+
+			<!-- Card 8 -->
+			<div class="col-md-4 col-sm-6">
+				<div class="work-card">
+					<div>
+						<div class="work-card-top">
+							<span class="work-number">#8</span>
+							<span class="work-category">HTML / CSS</span>
+						</div>
+						<h3>Front End Form</h3>
+						<p>Front-end invoice layout designed and styled using HTML and CSS.</p>
+					</div>
+					<a href="invoice2.html" class="work-btn">See Project</a>
+				</div>
+			</div>
+
+			<!-- Card 9 -->
+			<div class="col-md-4 col-sm-6">
+				<div class="work-card">
+					<div>
+						<div class="work-card-top">
+							<span class="work-number">#9</span>
+							<span class="work-category">JavaScript</span>
+						</div>
+						<h3>Back End / Interactive Invoice</h3>
+						<p>Interactive JavaScript invoice that processes inputs and calculates totals owed.</p>
+					</div>
+					<a href="invoice.html" class="work-btn">See Project</a>
+				</div>
+			</div>
+
+			<!-- Card 10 -->
+			<div class="col-md-4 col-sm-6">
+				<div class="work-card">
+					<div>
+						<div class="work-card-top">
+							<span class="work-number">#10</span>
+							<span class="work-category">E-Book Lab</span>
+						</div>
+						<h3>Exercise in E-Book (Page 521)</h3>
+						<p>Completed e-book coding exercise packaged as a downloadable archive.</p>
+					</div>
+					<a href="archive.zip" class="work-btn">Download Archive</a>
 				</div>
 			</div>
 
 		</div>
-	</div>
+	</main>
 
 	<footer class="site-footer">
 		<div class="container">
-			<p class="copyright-text">Copyright © 2026 Codex: Genesis Camilo</p>
+			<p class="copyright-text">Copyright &copy; 2026 Codex: Genesis Camilo</p>
 		</div>
 	</footer>
 
 	<script src="plugins.min.js"></script>
 	<script src="medigo-custom.min.js"></script>
+
+	<!-- Responsive Navigation Toggle -->
+	<script>
+		$(document).ready(function() {
+			const $menuToggle = $('#menuToggle');
+			const $mobileMenu = $('#mobileMenu');
+
+			if ($menuToggle.length && $mobileMenu.length) {
+				$menuToggle.on('click', function(e) {
+					e.preventDefault();
+					$mobileMenu.toggleClass('open');
+				});
+			}
+
+			$('.sub-toggle').on('click', function(e) {
+				e.preventDefault();
+				$(this).next('.sub_menu').toggleClass('open');
+			});
+		});
+	</script>
 </body>
 </html>
