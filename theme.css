@@ -88,14 +88,14 @@
   text-align: center;
   font-weight: 600;
   font-size: 1.05rem;
-  color: #1f2937;
+  color: #000000;
   background-color: #eff6ff;
   border-radius: 8px;
   min-height: 1.5rem;
 }
 
 #result.error {
-  color: #b91c1c;
+  color: #000000;
   background-color: #fef2f2;
   border: 1px solid #fecaca;
 }
